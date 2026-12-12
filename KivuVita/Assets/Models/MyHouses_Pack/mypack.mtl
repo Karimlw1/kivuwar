@@ -1,0 +1,72 @@
+newmtl PK_00
+Kd 0.930 0.850 0.620
+map_Kd pk_plaster.png
+newmtl PK_01
+Kd 0.620 0.640 0.660
+map_Kd pk_iron.png
+newmtl PK_02
+Kd 0.080 0.070 0.070
+newmtl PK_03
+Kd 0.850 0.850 0.820
+newmtl PK_04
+Kd 0.450 0.280 0.150
+map_Kd pk_wood.png
+newmtl PK_05
+Kd 0.800 0.120 0.120
+newmtl PK_06
+Kd 0.950 0.950 0.920
+newmtl PK_07
+Kd 0.300 0.300 0.300
+newmtl PK_08
+Kd 0.100 0.300 0.700
+newmtl PK_09
+Kd 0.620 0.780 0.880
+map_Kd pk_plaster.png
+newmtl PK_10
+Kd 0.620 0.300 0.180
+map_Kd pk_iron.png
+newmtl PK_11
+Kd 0.350 0.250 0.150
+newmtl PK_12
+Kd 0.950 0.750 0.100
+newmtl PK_13
+Kd 0.950 0.800 0.680
+map_Kd pk_plaster.png
+newmtl PK_14
+Kd 0.920 0.920 0.900
+map_Kd pk_plaster.png
+newmtl PK_15
+Kd 0.050 0.050 0.060
+newmtl PK_16
+Kd 0.720 0.850 0.720
+map_Kd pk_plaster.png
+newmtl PK_17
+Kd 0.950 0.850 0.600
+map_Kd pk_plaster.png
+newmtl PK_18
+Kd 0.700 0.820 0.900
+map_Kd pk_plaster.png
+newmtl PK_19
+Kd 0.900 0.700 0.650
+map_Kd pk_plaster.png
+newmtl PK_20
+Kd 0.780 0.880 0.720
+map_Kd pk_plaster.png
+newmtl PK_21
+Kd 0.930 0.840 0.620
+map_Kd pk_plaster.png
+newmtl PK_22
+Kd 0.600 0.750 0.850
+map_Kd pk_plaster.png
+newmtl PK_23
+Kd 0.880 0.620 0.550
+map_Kd pk_plaster.png
+newmtl PK_24
+Kd 0.800 0.880 0.700
+map_Kd pk_plaster.png
+newmtl PK_25
+Kd 0.900 0.780 0.500
+map_Kd pk_plaster.png
+newmtl PK_26
+Kd 0.750 0.700 0.850
+map_Kd pk_plaster.png

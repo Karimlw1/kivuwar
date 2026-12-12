@@ -1,0 +1,52 @@
+{
+  "id": "act1_maman",
+  "lines": [
+    {
+      "speaker": "maman",
+      "en": "Lwano! Finally. Where were you hiding?",
+      "fr": "Lwano ! Enfin. Tu te cachais où ?"
+    },
+    {
+      "choices": [
+        {
+          "en": "Just walking around Sake, Maman.",
+          "fr": "Je me promenais dans Sake, Maman.",
+          "next": "walk"
+        },
+        {
+          "en": "At the market, looking for work.",
+          "fr": "Au marché, je cherchais du travail.",
+          "next": "work",
+          "run": "flag:told_maman_work"
+        }
+      ]
+    },
+    {
+      "label": "walk",
+      "speaker": "maman",
+      "en": "Walking, walking... One day your legs will leave without you.",
+      "fr": "Marcher, marcher... Un jour tes jambes vont partir sans toi.",
+      "next": "food"
+    },
+    {
+      "label": "work",
+      "speaker": "maman",
+      "en": "Eh! That's my son. God will open a door, you'll see.",
+      "fr": "Eh ! C'est mon fils, ça. Dieu va ouvrir une porte, tu verras.",
+      "next": "food"
+    },
+    {
+      "label": "food",
+      "speaker": "maman",
+      "en": "The fufu is almost ready. Go and greet your father. Then call your brother, he's at Jeanbeck's again.",
+      "fr": "Le foufou est presque prêt. Va saluer ton père. Puis appelle ton frère, il est encore chez Jeanbeck."
+    },
+    {
+      "run": "complete:find_family;objective:talk_omari@Omari",
+      "ifNotFlag": "seen:act1_omari"
+    },
+    {
+      "run": "flag:met_maman"
+    }
+  ]
+}

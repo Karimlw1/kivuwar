@@ -1,0 +1,25 @@
+{
+  "id": "act1_family_night",
+  "lines": [
+    {
+      "speaker": "maman",
+      "en": "Lwano! My God, you're alive...",
+      "fr": "Lwano ! Mon Dieu, tu es vivant..."
+    },
+    {
+      "speaker": "papa",
+      "en": "Did you hear the shots? They are taking every boy, house by house.",
+      "fr": "Tu as entendu les tirs ? Ils prennent tous les garçons, maison par maison."
+    },
+    {
+      "speaker": "lwano",
+      "en": "Papa, Maman, you have to go. Now! Run to the bush, take nothing.",
+      "fr": "Papa, Maman, il faut partir. Maintenant ! Courez vers la brousse, ne prenez rien."
+    },
+    {
+      "speaker": "maman",
+      "en": "And Omari? Where is Omari?",
+      "fr": "Et Omari ? Où est Omari ?"
+    }
+  ]
+}

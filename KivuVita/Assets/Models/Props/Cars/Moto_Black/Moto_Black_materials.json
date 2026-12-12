@@ -1,0 +1,47 @@
+{
+ "materials": {
+  "Material_0": {
+   "image": null,
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 1.0,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  }
+ },
+ "cars": [
+  {
+   "file": "Moto_Black_meshId5.fbx",
+   "tris": 19552,
+   "ratio": 1.0
+  },
+  {
+   "file": "Moto_Black_meshId1.fbx",
+   "tris": 15488,
+   "ratio": 1.0
+  },
+  {
+   "file": "Moto_Black_meshId3.fbx",
+   "tris": 13868,
+   "ratio": 1.0
+  },
+  {
+   "file": "Moto_Black_meshId6.fbx",
+   "tris": 5120,
+   "ratio": 1.0
+  },
+  {
+   "file": "Moto_Black_meshId0.fbx",
+   "tris": 1008,
+   "ratio": 1.0
+  }
+ ],
+ "log": []
+}

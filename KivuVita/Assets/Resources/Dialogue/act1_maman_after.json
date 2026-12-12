@@ -1,0 +1,11 @@
+{
+  "id": "act1_maman_after",
+  "bark": true,
+  "lines": [
+    {
+      "speaker": "maman",
+      "en": "Go on, my child. And wash your hands before you eat!",
+      "fr": "Vas-y, mon enfant. Et lave-toi les mains avant de manger !"
+    }
+  ]
+}

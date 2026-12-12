@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab3e8a276bcb6814daa4ba2b18b1d256, type: 3}
+  m_Name: Weapon_sks
+  m_EditorClassIdentifier: 
+  id: sks
+  nameKey: weapon.sks
+  tier: 3
+  kind: 2
+  automatic: 0
+  damage: 44
+  roundsPerMinute: 300
+  magazineSize: 10
+  reloadTime: 3.2
+  ammoItemId: ammo_762x39
+  range: 350
+  hipSpread: 2.5
+  aimSpread: 0.4
+  recoil: 1.1
+  pellets: 1
+  explosionRadius: 0
+  aimFieldOfView: 38
+  model: {fileID: 919132149155446097, guid: 1b1f4be2f487c1b4ca4c6e5fa764d664, type: 3}
+  fireSounds:
+  - {fileID: 8300000, guid: 31514d3f64c31b64c9f9dbfa7cab16ea, type: 3}
+  - {fileID: 8300000, guid: efb48d274dae0d34caf8e1d93ba2f5fa, type: 3}
+  - {fileID: 8300000, guid: c8d70dc2d9ec63048a06f201be6ae517, type: 3}
+  reloadSound: {fileID: 8300000, guid: 783d1973053e5004c990cee75aa5a66c, type: 3}
+  emptySound: {fileID: 8300000, guid: 7ec736767f9da84468a8be05704dac8a, type: 3}
+  tailSound: {fileID: 8300000, guid: f31f01343f23b694a92fa6758f70204e, type: 3}
+  hitSounds: []

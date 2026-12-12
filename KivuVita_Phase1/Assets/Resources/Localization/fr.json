@@ -1,0 +1,10 @@
+{
+  "entries": [
+    { "key": "interact.door.open", "value": "Ouvrir la porte" },
+    { "key": "interact.door.close", "value": "Fermer la porte" },
+    { "key": "interact.door.locked", "value": "Verrouillée" },
+    { "key": "interact.light.on", "value": "Allumer la lumière" },
+    { "key": "interact.light.off", "value": "Éteindre la lumière" },
+    { "key": "interact.light.nopower", "value": "Pas d'électricité" }
+  ]
+}

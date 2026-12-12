@@ -1,0 +1,27 @@
+{
+ "materials": {
+  "Material #47": {
+   "image": "DM.psd",
+   "color": [
+    0.5879999995231628,
+    0.5879999995231628,
+    0.5879999995231628,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.6861664056777954,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "Material__47_Normal_OpenGL.png"
+  }
+ },
+ "cars": [
+  {
+   "file": "Moto_Classic.fbx",
+   "tris": 12010,
+   "ratio": 1.0
+  }
+ ],
+ "log": []
+}

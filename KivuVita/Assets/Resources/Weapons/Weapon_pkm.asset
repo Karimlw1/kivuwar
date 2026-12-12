@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab3e8a276bcb6814daa4ba2b18b1d256, type: 3}
+  m_Name: Weapon_pkm
+  m_EditorClassIdentifier: 
+  id: pkm
+  nameKey: weapon.pkm
+  tier: 1
+  kind: 0
+  automatic: 1
+  damage: 38
+  roundsPerMinute: 650
+  magazineSize: 100
+  reloadTime: 5.6
+  ammoItemId: ammo_762x54
+  range: 400
+  hipSpread: 4
+  aimSpread: 1.4
+  recoil: 1.1
+  pellets: 1
+  explosionRadius: 0
+  aimFieldOfView: 44
+  model: {fileID: 919132149155446097, guid: bf11734d5cede004e8b601a7e2ec05a0, type: 3}
+  fireSounds:
+  - {fileID: 8300000, guid: e4cd75f733716f94b8e3f6441b294b21, type: 3}
+  - {fileID: 8300000, guid: 11fa4fba1601b5d488950aa01c53cf08, type: 3}
+  - {fileID: 8300000, guid: 7fb8ccf03dc10fc4d994a963e501b961, type: 3}
+  reloadSound: {fileID: 8300000, guid: e6bb281689d46114a85009c8a21ea0ee, type: 3}
+  emptySound: {fileID: 8300000, guid: 7ec736767f9da84468a8be05704dac8a, type: 3}
+  tailSound: {fileID: 8300000, guid: f31f01343f23b694a92fa6758f70204e, type: 3}
+  hitSounds: []

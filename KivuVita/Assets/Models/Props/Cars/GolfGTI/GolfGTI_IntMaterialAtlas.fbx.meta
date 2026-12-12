@@ -1,0 +1,288 @@
+fileFormatVersion: 2
+guid: a8b7827609ea76740bab9a794c20ffa9
+ModelImporter:
+  serializedVersion: 24000
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Airbags [e1855a52]'
+    second: {fileID: 2100000, guid: c4881e416e9765849ada93d108df3277, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Ambilight US [p4ama4z6]'
+    second: {fileID: 2100000, guid: 5052e4e0c287d224dbdf0f4fd166e532, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Fabric FSB9JZ [prs91opj]'
+    second: {fileID: 2100000, guid: 43b89590d9fba0c47880d570bac09fb0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Fabric TPD2ZA [lbdkptr4]'
+    second: {fileID: 2100000, guid: 3763de5afdd1f3f49b3ba6411ae19430, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Golf GTI MY25 Screen 1 [maq53pwr]'
+    second: {fileID: 2100000, guid: edeacc0d8c2ab284699f88df266c5b2d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Golf GTI MY25 Screen 2 [foil4ula]'
+    second: {fileID: 2100000, guid: 0b1852c345856274db7c8094e2c53f42, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Int Black Synthetic Fabric [lztxptc6]'
+    second: {fileID: 2100000, guid: 86daf5feb481580469fcdbb37a65a681, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Int Carpet Bottom [d483233d]'
+    second: {fileID: 2100000, guid: bd6e3dd7448bc3a4fbe51ce0db121a3e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Int Carpet Storage [7d593573]'
+    second: {fileID: 2100000, guid: 875f150aedd6dc94cb8b389ce669f8c4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Int Net Black [0c99bf8b]'
+    second: {fileID: 2100000, guid: 40d0af46345fff04b9c94bb9d366479b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Int Seatbelt [302aaa32]'
+    second: {fileID: 2100000, guid: 9cf3aacf239985a4aba5de3cce913507, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Leather Rough Black [nukgaghb]'
+    second: {fileID: 2100000, guid: 7fe610a021f472347b6e0911e602b042, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Leather Smooth Black [430d14a8]'
+    second: {fileID: 2100000, guid: e976a73979198474db578979cd13d675, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Leather Smooth Dark Grey [4405fdeb]'
+    second: {fileID: 2100000, guid: 135c9b235bb0639409c0f4317a7b5a84, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Leather Smooth Dust White [xrb3vyqy]'
+    second: {fileID: 2100000, guid: 9bc5c6aaf11adcb41a062258c542b39d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Leather Smooth Lighter Dark Grey [chrte1tc]'
+    second: {fileID: 2100000, guid: 23870bcf036542a4a871db9c9357819b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Leather Smooth Perforated Black YEA2N7 [40jvtfwo]'
+    second: {fileID: 2100000, guid: 9b6723a843b36eb448e32e7caa30d8c0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Leather Smooth Perforated Black [6zpefow7]'
+    second: {fileID: 2100000, guid: 06056bcd7ca60bc4f8b4587ffaaba0d9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Leather Smooth Perforated White YEA2N7 [ryh99akm]'
+    second: {fileID: 2100000, guid: 1949d5962a750de40b17bef9f03faf6b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Leather Smooth Red [xn9kebdh]'
+    second: {fileID: 2100000, guid: 4dc76db3bb8c67c469bc573a18d3428a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Leather Smooth White [4862ca88]'
+    second: {fileID: 2100000, guid: 0eea36c76bc4b184abb0ae736751b4a4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Material Atlas [6e44401f]'
+    second: {fileID: 2100000, guid: 2255a5a9498d3604187d6bcf4a8f8483, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material Atlas [6e44401f].001
+    second: {fileID: 2100000, guid: 03668ef71c85a8b42bc6a6332cac07ad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Nubs Round [cdf2cb3f]'
+    second: {fileID: 2100000, guid: 99018beaf7ca94c49a849b6ea64d3547, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Pillars Dark [b7e70903]'
+    second: {fileID: 2100000, guid: 1d4af1674c6083547b65c785940dd7a5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Plastic Black Triangle K149B9 [03cjmxmz]'
+    second: {fileID: 2100000, guid: 193dcf5338224e643b6de51724166c8e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Roofliner Dark [5ca7a3f6]'
+    second: {fileID: 2100000, guid: 198f5300e36b81140998ee9d04606742, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Speaker Black A [7f53ec8e]'
+    second: {fileID: 2100000, guid: 3e6eba0bd6d559a4487d100087a05bb2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Speaker Black B [5b2cb54f]'
+    second: {fileID: 2100000, guid: 77cd714243837b24689bf7b683fcb20e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Steering Wheel L4X81U [kd74emtd]'
+    second: {fileID: 2100000, guid: 4370871837d79f246a9fd8715aef095f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Stitching Steering Wheel Red [7q26no74]'
+    second: {fileID: 2100000, guid: 838d32022ce129b45ae1fe3f387d643a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Stitching White [053e7a9e]'
+    second: {fileID: 2100000, guid: 51dc43d57c6b0594ab85ab18d29d0ecc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Suede Black [6c87045f]'
+    second: {fileID: 2100000, guid: 2d23827a5a662ac4281ec003144cfdf6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Sun Visor Black [2978afea]'
+    second: {fileID: 2100000, guid: e2ea8ca8d184c45429df73947338c6fc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'VW Golf GTI Seats Tag [z8skd5cg]'
+    second: {fileID: 2100000, guid: ffb14565413c3cd459a4124a204c498c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Windows Int [stvrpgnt]'
+    second: {fileID: 2100000, guid: ca683be651248564a99aa6584cc4bd08, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

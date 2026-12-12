@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab3e8a276bcb6814daa4ba2b18b1d256, type: 3}
+  m_Name: Weapon_rpg7
+  m_EditorClassIdentifier: 
+  id: rpg7
+  nameKey: weapon.rpg7
+  tier: 1
+  kind: 1
+  automatic: 0
+  damage: 420
+  roundsPerMinute: 12
+  magazineSize: 1
+  reloadTime: 4
+  ammoItemId: ammo_rpg
+  range: 300
+  hipSpread: 2
+  aimSpread: 0.6
+  recoil: 3
+  pellets: 1
+  explosionRadius: 7
+  aimFieldOfView: 40
+  model: {fileID: 919132149155446097, guid: f84d91702edf17b419c840e95186b084, type: 3}
+  fireSounds:
+  - {fileID: 8300000, guid: ddd600f7c44734641a1dfdb38a8c6b08, type: 3}
+  reloadSound: {fileID: 8300000, guid: de7078a377818e745aa1cb68242d6987, type: 3}
+  emptySound: {fileID: 8300000, guid: 7ec736767f9da84468a8be05704dac8a, type: 3}
+  tailSound: {fileID: 8300000, guid: 0ac4e279b4625544baad2a9ceb15d7cb, type: 3}
+  hitSounds: []

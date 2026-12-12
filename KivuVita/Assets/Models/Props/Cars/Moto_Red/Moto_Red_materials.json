@@ -1,0 +1,11 @@
+{
+ "materials": {},
+ "cars": [
+  {
+   "file": "Moto_Red.fbx",
+   "tris": 38645,
+   "ratio": 1.0
+  }
+ ],
+ "log": []
+}

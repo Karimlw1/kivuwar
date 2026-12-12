@@ -1,0 +1,132 @@
+# Exported from 3D Builder
+
+newmtl Mat_0
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\medwood.jpg
+
+newmtl Mat_1
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\Screenshot 2026-12-09 004701.png
+
+newmtl Mat_2
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\granite.jpg
+
+newmtl Mat_3
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\Screenshot 2026-12-09 004711.png
+
+newmtl Mat_4
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\Screenshot 2026-12-08 221643.png
+
+newmtl Mat_5
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\newsprnt.jpg
+
+newmtl Mat_6
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\Screenshot 2026-12-08 221659.png
+
+newmtl BaseColor_0
+Kd 0.737255 0.737255 0.737255
+
+newmtl Mat_7
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\Screenshot 2026-12-08 222036.png
+
+newmtl Mat_8
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\Screenshot 2026-12-08 221835.png
+
+newmtl Metallic_0
+Kd 0.521569 0.529412 0.494118
+
+newmtl Red_0
+Kd 0.827451 0.203922 0.078431
+
+newmtl Green_0
+Kd 0.129412 0.733333 0.298039
+
+newmtl Mat_9
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\droplets.jpg
+
+newmtl Mat_10
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\Screenshot 2026-12-08 221817.png
+
+newmtl Mat_11
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\Screenshot 2026-12-08 221756.png
+
+newmtl Mat_12
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\Screenshot 2026-12-08 221956.png
+
+newmtl Mat_13
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\Screenshot 2026-12-08 221620.png
+
+newmtl Mat_14
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\Screenshot 2026-12-08 221859.png
+
+newmtl Mat_15
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\Screenshot 2026-12-08 221849.png
+
+newmtl Mat_16
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\Screenshot 2026-12-08 221919.png
+
+newmtl Mat_17
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\Screenshot 2026-12-08 221555.png
+
+newmtl Mat_18
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\Screenshot 2026-12-08 222009.png
+
+newmtl Mat_19
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\walnut.jpg
+
+newmtl Mat_20
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\Screenshot 2026-12-09 004844.png
+
+newmtl Mat_21
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\Screenshot 2026-12-09 004730.png
+
+newmtl Mat_22
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\Screenshot 2026-12-08 221731.png
+
+newmtl Mat_23
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\Screenshot 2026-12-09 004853.png
+
+newmtl Mat_24
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\Screenshot 2026-12-08 221931.png
+
+newmtl Turquoise_0
+Kd 0.000000 0.627451 0.909804
+
+newmtl Mat_25
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\Screenshot 2026-12-08 222104.png
+
+newmtl Mat_26
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\Screenshot 2026-12-08 222050.png
+
+newmtl Mat_27
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\Screenshot 2026-12-08 221741.png
+
+newmtl Mat_28
+Kd 1.000000 1.000000 1.000000
+map_Kd C:\Users\alvin\Desktop\kivuwar\Screenshot 2026-12-08 222029.png

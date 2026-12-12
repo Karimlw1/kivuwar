@@ -1,0 +1,159 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7510925140562120018
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 22994035525522524}
+  - component: {fileID: 2202863808796197227}
+  - component: {fileID: 8540875433252352780}
+  m_Layer: 0
+  m_Name: RustyCar_B
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &22994035525522524
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7510925140562120018}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2031036168347268622}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &2202863808796197227
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7510925140562120018}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.8538191, y: 1.2951549, z: 5.2}
+  m_Center: {x: 0, y: 0.64757746, z: 0}
+--- !u!208 &8540875433252352780
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7510925140562120018}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.92690957, y: 0.64757746, z: 2.6}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0.64757746, z: 0}
+  m_TimeToStationary: 0.5
+--- !u!1001 &1992009264149975525
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 22994035525522524}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 13153954cf087c4408b423b7bc4893bb, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.72452915
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 13153954cf087c4408b423b7bc4893bb, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.72452915
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 13153954cf087c4408b423b7bc4893bb, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.72452915
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 13153954cf087c4408b423b7bc4893bb, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 13153954cf087c4408b423b7bc4893bb, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.040097833
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 13153954cf087c4408b423b7bc4893bb, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.10165596
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 13153954cf087c4408b423b7bc4893bb, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 13153954cf087c4408b423b7bc4893bb, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 13153954cf087c4408b423b7bc4893bb, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 13153954cf087c4408b423b7bc4893bb, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 13153954cf087c4408b423b7bc4893bb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 13153954cf087c4408b423b7bc4893bb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 13153954cf087c4408b423b7bc4893bb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -1041279737980340588, guid: 13153954cf087c4408b423b7bc4893bb, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a96b40f065108164f9688b86657bf784, type: 2}
+    - target: {fileID: 919132149155446097, guid: 13153954cf087c4408b423b7bc4893bb, type: 3}
+      propertyPath: m_Name
+      value: RustyCar_B
+      objectReference: {fileID: 0}
+    - target: {fileID: 5694059874591286030, guid: 13153954cf087c4408b423b7bc4893bb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8835409689826365435, guid: 13153954cf087c4408b423b7bc4893bb, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a96b40f065108164f9688b86657bf784, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 13153954cf087c4408b423b7bc4893bb, type: 3}
+--- !u!4 &2031036168347268622 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 13153954cf087c4408b423b7bc4893bb, type: 3}
+  m_PrefabInstance: {fileID: 1992009264149975525}
+  m_PrefabAsset: {fileID: 0}

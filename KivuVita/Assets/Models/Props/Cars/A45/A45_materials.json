@@ -1,0 +1,437 @@
+{
+ "materials": {
+  "A45:MI_1236020001_002": {
+   "image": "file1.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.5038610696792603,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "A45:MI_Cabin1": {
+   "image": "file2.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.5178718566894531,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": "file3.png"
+  },
+  "A45:MI_Cabin_A1": {
+   "image": "file2.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.5250322222709656,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": "file3.png"
+  },
+  "A45:MI_Cabin_Carpet_A1": {
+   "image": "file2.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": "file3.png"
+  },
+  "A45:MI_Cabin_Leather_A1": {
+   "image": "file2.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.5625886917114258,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": "file3.png"
+  },
+  "A45:MI_Cabin_Leather_B1": {
+   "image": "file2.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": "file3.png"
+  },
+  "A45:MI_Cabin_Leather_C1": {
+   "image": "file2.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": "file3.png"
+  },
+  "A45:MI_Cabin_Plastic_A1": {
+   "image": "file2.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": "file3.png"
+  },
+  "A45:MI_Cabin_Suede_A_002": {
+   "image": "file2.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.41510865092277527,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": "file3.png"
+  },
+  "A45:MI_Change_Brake1": {
+   "image": "file8.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.43295636773109436,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": "file9.png"
+  },
+  "A45:MI_ChangeA_Rim1": {
+   "image": "file4.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.4451737403869629,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": "file5.png"
+  },
+  "A45:MI_ChangeA_Tyre1": {
+   "image": "file6.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.420996755361557,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": "file7.png"
+  },
+  "A45:MI_Dashboard1": {
+   "image": "file10.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.375444233417511,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "A45:MI_Engine1": {
+   "image": "file11.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.6124309301376343,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": "file12.png"
+  },
+  "A45:MI_Engine_A1": {
+   "image": "file11.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.45138445496559143,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": "file12.png"
+  },
+  "A45:MI_Engine_Suede_A1": {
+   "image": "file11.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": "file12.png"
+  },
+  "A45:MI_Exhaust1": {
+   "image": "file13.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.5785472989082336,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "A45:MI_Glass_In_WindowGlass1": {
+   "image": null,
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.457666277885437,
+   "alpha": 0.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "A45:MI_Glass_Light1": {
+   "image": null,
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.43295636773109436,
+   "alpha": 0.4755244851112366,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "A45:MI_Light1": {
+   "image": "file14.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.43295636773109436,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": "file15.png"
+  },
+  "A45:MI_Logo1": {
+   "image": "file16.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.6036882996559143,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": "file17.png"
+  },
+  "A45:MI_Mirror_004": {
+   "image": null,
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "grille2:MI_Grid_C1": {
+   "image": "file20.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.5038610696792603,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "grille3:MI_Grid_B1": {
+   "image": "file21.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.420996755361557,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": "file22.png"
+  },
+  "grille4:MI_Cabin_Grid_B_002": {
+   "image": "file23.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": "file24.png"
+  },
+  "grille5:MI_Engine_Carbon_A1": {
+   "image": "file25.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.5396869778633118,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": "file26.png"
+  },
+  "grille5:MI_Engine_Tinfoil_A_002": {
+   "image": null,
+   "color": [
+    0.11888112127780914,
+    0.11888112127780914,
+    0.11888112127780914,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": "file27.png"
+  },
+  "grille:MI_Grid_A1": {
+   "image": "file18.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.5,
+   "rough": 0.41510865092277527,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": "file19.png"
+  }
+ },
+ "cars": [
+  {
+   "file": "A45.fbx",
+   "tris": 540348,
+   "ratio": 0.167
+  }
+ ],
+ "log": [
+  "badge blanked: file16",
+  "badge blanked: file16.001",
+  "badge blanked: file16.002",
+  "badge blanked: file17"
+ ]
+}

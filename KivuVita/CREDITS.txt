@@ -1,0 +1,12 @@
+NSG 1: Kivu - third-party assets
+================================
+
+"Free Porsche 911 Carrera 4S" 3D model
+  Author: <fill in the Sketchfab author name>
+  Source: <fill in the Sketchfab page link>
+  License: CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/
+  Changes: maker's badge and German licence plate removed, local plate added, converted to FBX,
+           new materials; shown in game as an unbranded sports car ("Carrera").
+
+Old rusty car models, rusted can, stone, coconut palm (Sketchfab), textures (ambientCG, CC0),
+HDRI skies (Poly Haven / ambientCG, CC0): add author and licence for each CC BY item here as well.

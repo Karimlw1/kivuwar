@@ -1,0 +1,55 @@
+{
+  "id": "act1_papa",
+  "lines": [
+    {
+      "speaker": "papa",
+      "en": "My son. Come, sit a moment.",
+      "fr": "Mon fils. Viens, assieds-toi un moment."
+    },
+    {
+      "speaker": "papa",
+      "en": "You heard the radio? The Katanyama took Kibumba this morning. People are running from Rugari.",
+      "fr": "Tu as écouté la radio ? Les Katanyama ont pris Kibumba ce matin. Les gens fuient Rugari."
+    },
+    {
+      "choices": [
+        {
+          "en": "They won't come to Sake, Papa.",
+          "fr": "Ils ne viendront pas à Sake, Papa.",
+          "next": "calm"
+        },
+        {
+          "en": "Should we leave for Goma?",
+          "fr": "On devrait partir pour Goma ?",
+          "next": "leave"
+        }
+      ]
+    },
+    {
+      "label": "calm",
+      "speaker": "papa",
+      "en": "Let God hear you. But a man prepares, even when he hopes.",
+      "fr": "Que Dieu t'entende. Mais un homme se prépare, même quand il espère.",
+      "next": "warn"
+    },
+    {
+      "label": "leave",
+      "speaker": "papa",
+      "en": "And go where? Goma is already full of people sleeping in churches. We stay. But we keep our eyes open.",
+      "fr": "Et aller où ? Goma est déjà pleine de gens qui dorment dans les églises. On reste. Mais on garde les yeux ouverts.",
+      "next": "warn"
+    },
+    {
+      "label": "warn",
+      "speaker": "papa",
+      "en": "If anything happens tonight... anything... you come straight here. You hear me?",
+      "fr": "S'il se passe quelque chose cette nuit... n'importe quoi... tu viens directement ici. Tu m'entends ?"
+    },
+    {
+      "speaker": "lwano",
+      "en": "I hear you, Papa.",
+      "fr": "Je t'entends, Papa.",
+      "run": "flag:papa_warned"
+    }
+  ]
+}

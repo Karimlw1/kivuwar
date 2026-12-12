@@ -1,0 +1,112 @@
+{
+ "materials": {
+  "Floor": {
+   "image": "Pirelli_Diablo_Shadow_Bake.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "cutout": 0,
+   "normal": null
+  },
+  "Rims": {
+   "image": null,
+   "color": [
+    0.0,
+    0.4679032862186432,
+    0.8000000715255737,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "cutout": 0,
+   "normal": "Rims_Low_normal.png"
+  },
+  "TKC_Tires": {
+   "image": "TKC_Tires_Low_Base_Color.png",
+   "color": [
+    0.8000000715255737,
+    0.6442816257476807,
+    0.0,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "cutout": 0,
+   "normal": "TKC_Tires_Low_Normal.png"
+  }
+ },
+ "props": [
+  {
+   "file": "Tyres_Plane001.fbx",
+   "tris": 2,
+   "ratio": 1.0
+  },
+  {
+   "file": "Tyres_Rims001low.fbx",
+   "tris": 1296,
+   "ratio": 1.0
+  },
+  {
+   "file": "Tyres_Rims002low.fbx",
+   "tris": 1296,
+   "ratio": 1.0
+  },
+  {
+   "file": "Tyres_Rims003low.fbx",
+   "tris": 1728,
+   "ratio": 1.0
+  },
+  {
+   "file": "Tyres_Rims004low.fbx",
+   "tris": 1728,
+   "ratio": 1.0
+  },
+  {
+   "file": "Tyres_TKCFrontTireLow000.fbx",
+   "tris": 6952,
+   "ratio": 0.432
+  },
+  {
+   "file": "Tyres_TKCFrontTireLow001.fbx",
+   "tris": 1056,
+   "ratio": 1.0
+  },
+  {
+   "file": "Tyres_TKCFrontTireLow003.fbx",
+   "tris": 1056,
+   "ratio": 1.0
+  },
+  {
+   "file": "Tyres_TKCRearTireLow002.fbx",
+   "tris": 720,
+   "ratio": 1.0
+  },
+  {
+   "file": "Tyres_TKCRearTireLow003.fbx",
+   "tris": 5760,
+   "ratio": 0.521
+  },
+  {
+   "file": "Tyres_TKCRearTireLow004.fbx",
+   "tris": 720,
+   "ratio": 1.0
+  }
+ ],
+ "log": [
+  "could not save Pirelli_Diablo_Shadow_Bake.png: Error: Image 'Pirelli_Diablo_Shadow_Bake.png' does not have any image data\n"
+ ]
+}

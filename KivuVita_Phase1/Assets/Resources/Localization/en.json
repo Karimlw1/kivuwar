@@ -1,0 +1,10 @@
+{
+  "entries": [
+    { "key": "interact.door.open", "value": "Open door" },
+    { "key": "interact.door.close", "value": "Close door" },
+    { "key": "interact.door.locked", "value": "Locked" },
+    { "key": "interact.light.on", "value": "Turn on light" },
+    { "key": "interact.light.off", "value": "Turn off light" },
+    { "key": "interact.light.nopower", "value": "No electricity" }
+  ]
+}

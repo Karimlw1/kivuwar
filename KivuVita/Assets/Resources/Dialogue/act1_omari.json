@@ -1,0 +1,58 @@
+{
+  "id": "act1_omari",
+  "lines": [
+    {
+      "speaker": "omari",
+      "en": "Eh, small brother! Jeanbeck says he crushed you at football again.",
+      "fr": "Eh, petit frère ! Jeanbeck dit qu'il t'a encore écrasé au foot."
+    },
+    {
+      "speaker": "jeanbeck",
+      "en": "Three to one. And I was being gentle, kkk.",
+      "fr": "Trois à un. Et j'étais gentil, kkk."
+    },
+    {
+      "speaker": "lwano",
+      "en": "You cheated, everybody saw it!",
+      "fr": "T'as triché, tout le monde l'a vu !"
+    },
+    {
+      "speaker": "jeanbeck",
+      "en": "Cheated? Me? Ask the big tree, it saw everything.",
+      "fr": "Triché ? Moi ? Demande au grand arbre, il a tout vu."
+    },
+    {
+      "speaker": "omari",
+      "en": "Listen, Lwano...",
+      "fr": "Écoute, Lwano..."
+    },
+    {
+      "speaker": "omari",
+      "en": "Take this. Keep it for me for a few days.",
+      "fr": "Prends ça. Garde-le pour moi quelques jours.",
+      "run": "item:omari_bracelet;flag:has_bracelet"
+    },
+    {
+      "speaker": "lwano",
+      "en": "Your bracelet? You never take it off.",
+      "fr": "Ton bracelet ? Tu ne l'enlèves jamais."
+    },
+    {
+      "speaker": "omari",
+      "en": "Papa gave it to me when I was your age. I don't know... I have a feeling. Just keep it, eh?",
+      "fr": "Papa me l'a donné quand j'avais ton âge. Je ne sais pas... j'ai un pressentiment. Garde-le, hein ?"
+    },
+    {
+      "speaker": "jeanbeck",
+      "en": "Tomorrow I'll show you the shortcut through the banana field. Faster than the road, and nobody sees you.",
+      "fr": "Demain je te montre le raccourci par les bananiers. Plus rapide que la route, et personne ne te voit.",
+      "run": "flag:shortcut_promised"
+    },
+    {
+      "speaker": "omari",
+      "en": "It's getting late. Go home before Maman starts shouting. Tomorrow we eat together.",
+      "fr": "Il se fait tard. Rentre avant que Maman commence à crier. Demain on mange ensemble.",
+      "run": "complete:join_omari;objective:go_home@House_Lwano"
+    }
+  ]
+}

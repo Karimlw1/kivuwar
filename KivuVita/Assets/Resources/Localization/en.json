@@ -1,0 +1,1488 @@
+{
+  "entries": [
+    {
+      "key": "interact.door.open",
+      "value": "Open door"
+    },
+    {
+      "key": "interact.door.close",
+      "value": "Close door"
+    },
+    {
+      "key": "interact.door.locked",
+      "value": "Locked"
+    },
+    {
+      "key": "interact.light.on",
+      "value": "Turn on light"
+    },
+    {
+      "key": "interact.light.off",
+      "value": "Turn off light"
+    },
+    {
+      "key": "interact.light.nopower",
+      "value": "No electricity"
+    },
+    {
+      "key": "interact.pickup",
+      "value": "Take {0}"
+    },
+    {
+      "key": "hud.health",
+      "value": "Health"
+    },
+    {
+      "key": "hud.food",
+      "value": "Food"
+    },
+    {
+      "key": "hud.water",
+      "value": "Water"
+    },
+    {
+      "key": "ui.inventory.title",
+      "value": "Inventory"
+    },
+    {
+      "key": "ui.inventory.capacity",
+      "value": "{0} / {1} slots used"
+    },
+    {
+      "key": "ui.inventory.hint",
+      "value": "Tab or Esc to close"
+    },
+    {
+      "key": "ui.inventory.use",
+      "value": "Use"
+    },
+    {
+      "key": "ui.inventory.drop",
+      "value": "Drop"
+    },
+    {
+      "key": "ui.inventory.empty",
+      "value": "Empty"
+    },
+    {
+      "key": "ui.inventory.select",
+      "value": "Select an item."
+    },
+    {
+      "key": "msg.inventory_full",
+      "value": "No space left. Drop something first."
+    },
+    {
+      "key": "msg.cannot_use",
+      "value": "This can't be used right now."
+    },
+    {
+      "key": "msg.no_flashlight",
+      "value": "You don't have a flashlight."
+    },
+    {
+      "key": "msg.saved",
+      "value": "Game saved"
+    },
+    {
+      "key": "msg.save_failed",
+      "value": "Could not save the game"
+    },
+    {
+      "key": "msg.no_save",
+      "value": "No saved game yet"
+    },
+    {
+      "key": "msg.loaded",
+      "value": "Game loaded"
+    },
+    {
+      "key": "msg.checkpoint",
+      "value": "Checkpoint"
+    },
+    {
+      "key": "msg.died",
+      "value": "You did not survive."
+    },
+    {
+      "key": "item.water_bottle.name",
+      "value": "Water bottle"
+    },
+    {
+      "key": "item.water_bottle.desc",
+      "value": "Clean drinking water. Restores thirst."
+    },
+    {
+      "key": "item.canned_food.name",
+      "value": "Canned beans"
+    },
+    {
+      "key": "item.canned_food.desc",
+      "value": "Enough for one meal. Restores hunger."
+    },
+    {
+      "key": "item.first_aid_kit.name",
+      "value": "First aid kit"
+    },
+    {
+      "key": "item.first_aid_kit.desc",
+      "value": "Bandages and antiseptic. Restores health."
+    },
+    {
+      "key": "item.flashlight.name",
+      "value": "Flashlight"
+    },
+    {
+      "key": "item.flashlight.desc",
+      "value": "Press F to switch it on or off."
+    },
+    {
+      "key": "item.radio.name",
+      "value": "Radio"
+    },
+    {
+      "key": "item.radio.desc",
+      "value": "A small battery radio. News may come through it."
+    },
+    {
+      "key": "item.documents.name",
+      "value": "Identity papers"
+    },
+    {
+      "key": "item.documents.desc",
+      "value": "Your papers. Very hard to replace."
+    },
+    {
+      "key": "item.family_photo.name",
+      "value": "Family photograph"
+    },
+    {
+      "key": "item.family_photo.desc",
+      "value": "Your family, all together."
+    },
+    {
+      "key": "item.blanket.name",
+      "value": "Blanket"
+    },
+    {
+      "key": "item.blanket.desc",
+      "value": "Keeps you warm at night."
+    },
+    {
+      "key": "item.knife.name",
+      "value": "Kitchen knife"
+    },
+    {
+      "key": "item.knife.desc",
+      "value": "For cutting rope, cloth and food."
+    },
+    {
+      "key": "item.machete.name",
+      "value": "Machete"
+    },
+    {
+      "key": "item.machete.desc",
+      "value": "For clearing a path through the bush."
+    },
+    {
+      "key": "map.title",
+      "value": "Sake — Lwano's map"
+    },
+    {
+      "key": "map.hint",
+      "value": "M or Esc: close map"
+    },
+    {
+      "key": "map.home",
+      "value": "Home"
+    },
+    {
+      "key": "map.road",
+      "value": "Main road"
+    },
+    {
+      "key": "map.market",
+      "value": "Market"
+    },
+    {
+      "key": "map.church",
+      "value": "Church"
+    },
+    {
+      "key": "map.river",
+      "value": "River"
+    },
+    {
+      "key": "map.bridge",
+      "value": "Bridge"
+    },
+    {
+      "key": "map.farm",
+      "value": "Farm"
+    },
+    {
+      "key": "map.bananas",
+      "value": "Banana field"
+    },
+    {
+      "key": "map.bigtree",
+      "value": "Big tree"
+    },
+    {
+      "key": "interact.talk",
+      "value": "Talk"
+    },
+    {
+      "key": "npc.papa",
+      "value": "Papa"
+    },
+    {
+      "key": "npc.maman",
+      "value": "Maman"
+    },
+    {
+      "key": "npc.omari",
+      "value": "Omari"
+    },
+    {
+      "key": "npc.jeanbeck",
+      "value": "Jeanbeck"
+    },
+    {
+      "key": "map.family",
+      "value": "Family"
+    },
+    {
+      "key": "talk.papa.1",
+      "value": "Papa: Don't stay out too late, son."
+    },
+    {
+      "key": "talk.papa.2",
+      "value": "Papa: The radio says things are not good near Kibumba. Keep your eyes open."
+    },
+    {
+      "key": "talk.maman.1",
+      "value": "Maman: The food is almost ready. Go and wash your hands."
+    },
+    {
+      "key": "talk.maman.2",
+      "value": "Maman: Lwano, you've grown thin. Eat properly tonight, eh?"
+    },
+    {
+      "key": "talk.omari.1",
+      "value": "Omari: Little brother! Where were you? Maman was looking for you."
+    },
+    {
+      "key": "talk.omari.2",
+      "value": "Omari: Tomorrow you come with me to the market. No excuses."
+    },
+    {
+      "key": "talk.jeanbeck.1",
+      "value": "Jeanbeck: Football at the big tree tomorrow? I'll beat you again, kkk."
+    },
+    {
+      "key": "talk.jeanbeck.2",
+      "value": "Jeanbeck: You still don't know the shortcut through the bananas? Follow me one day."
+    },
+    {
+      "key": "talk.town.1",
+      "value": "Habari ya jioni!"
+    },
+    {
+      "key": "talk.town.2",
+      "value": "Beans went up again at the market. Life is hard."
+    },
+    {
+      "key": "talk.town.3",
+      "value": "They say soldiers are moving on the Goma road."
+    },
+    {
+      "key": "talk.town.4",
+      "value": "Greet your mother for me, eh."
+    },
+    {
+      "key": "talk.town.5",
+      "value": "The lights went off again. Typical."
+    },
+    {
+      "key": "talk.town.6",
+      "value": "Sake is quiet tonight... too quiet."
+    },
+    {
+      "key": "obj.header",
+      "value": "Objective"
+    },
+    {
+      "key": "obj.find_family",
+      "value": "Go to your family's house"
+    },
+    {
+      "key": "obj.talk_omari",
+      "value": "Talk to Omari"
+    },
+    {
+      "key": "obj.go_home",
+      "value": "Go back home"
+    },
+    {
+      "key": "obj.sleep",
+      "value": "Go to bed (from 21:00)"
+    },
+    {
+      "key": "ui.continue",
+      "value": "E   continue"
+    },
+    {
+      "key": "npc.lwano",
+      "value": "Lwano"
+    },
+    {
+      "key": "npc.radio",
+      "value": "Radio"
+    },
+    {
+      "key": "npc.katanyama",
+      "value": "Katanyama soldier"
+    },
+    {
+      "key": "item.omari_bracelet.name",
+      "value": "Omari's bracelet"
+    },
+    {
+      "key": "item.omari_bracelet.desc",
+      "value": "Papa gave it to Omari when he was young. Omari asked you to keep it."
+    },
+    {
+      "key": "msg.received.omari_bracelet",
+      "value": "Received: Omari's bracelet"
+    },
+    {
+      "key": "obj.join_omari",
+      "value": "Find Omari at Jeanbeck's house"
+    },
+    {
+      "key": "weapon.pkm",
+      "value": "PKM machine gun"
+    },
+    {
+      "key": "weapon.rpg7",
+      "value": "RPG-7"
+    },
+    {
+      "key": "weapon.ak47",
+      "value": "AK-47"
+    },
+    {
+      "key": "weapon.fal",
+      "value": "FN FAL"
+    },
+    {
+      "key": "weapon.sks",
+      "value": "SKS"
+    },
+    {
+      "key": "weapon.shotgun",
+      "value": "Pump shotgun"
+    },
+    {
+      "key": "weapon.makarov",
+      "value": "Makarov"
+    },
+    {
+      "key": "weapon.tt33",
+      "value": "TT-33"
+    },
+    {
+      "key": "weapon.machete",
+      "value": "Machete"
+    },
+    {
+      "key": "weapon.knife",
+      "value": "Knife"
+    },
+    {
+      "key": "weapon.tier",
+      "value": "tier"
+    },
+    {
+      "key": "weapon.reloading",
+      "value": "Reloading"
+    },
+    {
+      "key": "weapon.reload_hint",
+      "value": "R  reload"
+    },
+    {
+      "key": "weapon.empty",
+      "value": "No ammunition"
+    },
+    {
+      "key": "weapon.hands",
+      "value": "Hands"
+    },
+    {
+      "key": "interact.take",
+      "value": "Take"
+    },
+    {
+      "key": "msg.no_ammo",
+      "value": "No ammunition for this weapon"
+    },
+    {
+      "key": "msg.no_weapon_tier.1",
+      "value": "No heavy weapon (tier 1)"
+    },
+    {
+      "key": "msg.no_weapon_tier.2",
+      "value": "No assault rifle (tier 2)"
+    },
+    {
+      "key": "msg.no_weapon_tier.3",
+      "value": "No rifle or shotgun (tier 3)"
+    },
+    {
+      "key": "msg.no_weapon_tier.4",
+      "value": "No handgun (tier 4)"
+    },
+    {
+      "key": "msg.no_weapon_tier.5",
+      "value": "No blade (tier 5)"
+    },
+    {
+      "key": "item.ammo_762x39.name",
+      "value": "7.62×39 rounds (AK-47, SKS)"
+    },
+    {
+      "key": "item.ammo_762x51.name",
+      "value": "7.62×51 rounds (FAL)"
+    },
+    {
+      "key": "item.ammo_762x54.name",
+      "value": "7.62×54R belt (PKM)"
+    },
+    {
+      "key": "item.ammo_12g.name",
+      "value": "12-gauge shells"
+    },
+    {
+      "key": "item.ammo_9x18.name",
+      "value": "9×18 rounds (Makarov)"
+    },
+    {
+      "key": "item.ammo_762x25.name",
+      "value": "7.62×25 rounds (TT-33)"
+    },
+    {
+      "key": "item.ammo_rpg.name",
+      "value": "RPG rocket"
+    },
+    {
+      "key": "item.ammo_762x39.desc",
+      "value": "Ammunition. Every shot counts: it runs out."
+    },
+    {
+      "key": "item.ammo_762x51.desc",
+      "value": "Ammunition. Every shot counts: it runs out."
+    },
+    {
+      "key": "item.ammo_762x54.desc",
+      "value": "Ammunition. Every shot counts: it runs out."
+    },
+    {
+      "key": "item.ammo_12g.desc",
+      "value": "Ammunition. Every shot counts: it runs out."
+    },
+    {
+      "key": "item.ammo_9x18.desc",
+      "value": "Ammunition. Every shot counts: it runs out."
+    },
+    {
+      "key": "item.ammo_762x25.desc",
+      "value": "Ammunition. Every shot counts: it runs out."
+    },
+    {
+      "key": "item.ammo_rpg.desc",
+      "value": "Ammunition. Every shot counts: it runs out."
+    },
+    {
+      "key": "npc.townsperson",
+      "value": "Townsman"
+    },
+    {
+      "key": "npc.townswoman",
+      "value": "Townswoman"
+    },
+    {
+      "key": "npc.guard",
+      "value": "Watchman"
+    },
+    {
+      "key": "npc.bandit",
+      "value": "Bandit"
+    },
+    {
+      "key": "interact.handover",
+      "value": "Hand over your things"
+    },
+    {
+      "key": "msg.bandits",
+      "value": "Bandits! Hand something over (E), fight, or run."
+    },
+    {
+      "key": "msg.robbed",
+      "value": "They took some of your things."
+    },
+    {
+      "key": "msg.robbed_nothing",
+      "value": "You have nothing to give."
+    },
+    {
+      "key": "bark.fight.start.1",
+      "value": "You want a fight? Come on!"
+    },
+    {
+      "key": "bark.fight.start.2",
+      "value": "Don't touch me!"
+    },
+    {
+      "key": "bark.fight.start.3",
+      "value": "Eh! You'll see!"
+    },
+    {
+      "key": "bark.fight.down.1",
+      "value": "Enough... enough!"
+    },
+    {
+      "key": "bark.fight.down.2",
+      "value": "Aïe... my head..."
+    },
+    {
+      "key": "bark.fight.down.3",
+      "value": "Okay, you win!"
+    },
+    {
+      "key": "bark.fight.won.1",
+      "value": "Go home!"
+    },
+    {
+      "key": "bark.fight.won.2",
+      "value": "Stay down!"
+    },
+    {
+      "key": "bark.fight.won.3",
+      "value": "Next time, think first."
+    },
+    {
+      "key": "bark.guard.stop.1",
+      "value": "Stop right there!"
+    },
+    {
+      "key": "bark.guard.stop.2",
+      "value": "Hey! Leave him alone!"
+    },
+    {
+      "key": "bark.guard.stop.3",
+      "value": "Not here, not on my street!"
+    },
+    {
+      "key": "bark.bandit.attack.1",
+      "value": "You asked for it!"
+    },
+    {
+      "key": "bark.bandit.attack.2",
+      "value": "Get him!"
+    },
+    {
+      "key": "bark.bandit.attack.3",
+      "value": "Too late, my friend!"
+    },
+    {
+      "key": "bark.bandit.demand.1",
+      "value": "Hey you! Empty your bag. Now."
+    },
+    {
+      "key": "bark.bandit.demand.2",
+      "value": "Give us what you have and you walk away."
+    },
+    {
+      "key": "bark.bandit.demand.3",
+      "value": "Quiet... the money, the food. Hand it over."
+    },
+    {
+      "key": "bark.bandit.scared.1",
+      "value": "Wait... that's the one. Leave him."
+    },
+    {
+      "key": "bark.bandit.scared.2",
+      "value": "Not him. Let's go."
+    },
+    {
+      "key": "bark.bandit.scared.3",
+      "value": "Forget it, he's crazy."
+    },
+    {
+      "key": "bark.bandit.giveup.1",
+      "value": "Run, rabbit, run!"
+    },
+    {
+      "key": "bark.bandit.giveup.2",
+      "value": "Let him go."
+    },
+    {
+      "key": "bark.bandit.giveup.3",
+      "value": "We'll find you another night."
+    },
+    {
+      "key": "bark.bandit.hurry.1",
+      "value": "I'm not asking twice!"
+    },
+    {
+      "key": "bark.bandit.hurry.2",
+      "value": "Faster!"
+    },
+    {
+      "key": "bark.bandit.hurry.3",
+      "value": "Don't make me angry."
+    },
+    {
+      "key": "bark.bandit.thanks.1",
+      "value": "Good. Now disappear."
+    },
+    {
+      "key": "bark.bandit.thanks.2",
+      "value": "Wise man."
+    },
+    {
+      "key": "bark.bandit.thanks.3",
+      "value": "Go. And you saw nothing."
+    },
+    {
+      "key": "bark.katanyama.attack.1",
+      "value": "There! Shoot him!"
+    },
+    {
+      "key": "bark.katanyama.attack.2",
+      "value": "Don't let him run!"
+    },
+    {
+      "key": "bark.katanyama.attack.3",
+      "value": "Halt! Hands up!"
+    },
+    {
+      "key": "bark.civ.flee.1",
+      "value": "Run! Run!"
+    },
+    {
+      "key": "bark.civ.flee.2",
+      "value": "Help! Help!"
+    },
+    {
+      "key": "bark.civ.flee.3",
+      "value": "Leave me alone!"
+    },
+    {
+      "key": "bark.civ.dont_shoot.1",
+      "value": "Don't shoot! Please!"
+    },
+    {
+      "key": "bark.civ.dont_shoot.2",
+      "value": "I have nothing!"
+    },
+    {
+      "key": "bark.civ.dont_shoot.3",
+      "value": "Please, I have children!"
+    },
+    {
+      "key": "bark.crowd.1",
+      "value": "Hit him! Hit him!"
+    },
+    {
+      "key": "bark.crowd.2",
+      "value": "Ooh! Did you see that?"
+    },
+    {
+      "key": "bark.crowd.3",
+      "value": "Fight! Fight!"
+    },
+    {
+      "key": "bark.katanyama.suspect.1",
+      "value": "Who's there?"
+    },
+    {
+      "key": "bark.katanyama.suspect.2",
+      "value": "I saw something... over there."
+    },
+    {
+      "key": "bark.katanyama.suspect.3",
+      "value": "Come out! Slowly!"
+    },
+    {
+      "key": "bark.katanyama.nothing.1",
+      "value": "Nothing. Just a dog."
+    },
+    {
+      "key": "bark.katanyama.nothing.2",
+      "value": "Forget it, keep moving."
+    },
+    {
+      "key": "bark.katanyama.nothing.3",
+      "value": "Must be the wind."
+    },
+    {
+      "key": "msg.katanyama_in",
+      "value": "Katanyama soldiers are in the streets. Stay low, stay in the dark."
+    },
+    {
+      "key": "msg.katanyama_out",
+      "value": "The soldiers have pulled back."
+    },
+    {
+      "key": "msg.no_money",
+      "value": "Not enough NSG Cash."
+    },
+    {
+      "key": "interact.shop",
+      "value": "Buy / ask for work"
+    },
+    {
+      "key": "interact.deliver",
+      "value": "Hand over the package"
+    },
+    {
+      "key": "shop.title",
+      "value": "Market stall"
+    },
+    {
+      "key": "shop.you_have",
+      "value": "You have"
+    },
+    {
+      "key": "shop.water",
+      "value": "Drinking water"
+    },
+    {
+      "key": "shop.food",
+      "value": "Basic food"
+    },
+    {
+      "key": "shop.meal",
+      "value": "Full meal (eat now)"
+    },
+    {
+      "key": "shop.first_aid",
+      "value": "First-aid supplies"
+    },
+    {
+      "key": "shop.work",
+      "value": "Ask for work (delivery, $10-20)"
+    },
+    {
+      "key": "shop.work_busy",
+      "value": "You already have a delivery"
+    },
+    {
+      "key": "shop.close",
+      "value": "Press 1-5 to choose. E or Esc to close."
+    },
+    {
+      "key": "obj.job_delivery",
+      "value": "Deliver the package to the vendor"
+    },
+    {
+      "key": "msg.job_taken",
+      "value": "Delivery: {0} if you arrive within {1} seconds."
+    },
+    {
+      "key": "msg.job_busy",
+      "value": "Finish your delivery first."
+    },
+    {
+      "key": "msg.job_none",
+      "value": "No work right now."
+    },
+    {
+      "key": "msg.job_failed",
+      "value": "The delivery failed."
+    },
+    {
+      "key": "job.paid",
+      "value": "delivery paid"
+    },
+    {
+      "key": "job.paid_late",
+      "value": "late delivery, less pay"
+    },
+    {
+      "key": "job.mission",
+      "value": "mission reward"
+    },
+    {
+      "key": "msg.robbed_cash",
+      "value": "They took {0} from you."
+    },
+    {
+      "key": "bark.call.both",
+      "value": "Omari! Jeanbeck! Help me!"
+    },
+    {
+      "key": "bark.call.omari",
+      "value": "Omari! Help!"
+    },
+    {
+      "key": "bark.call.jeanbeck",
+      "value": "Jeanbeck! Over here!"
+    },
+    {
+      "key": "msg.call_coming",
+      "value": "Omari and Jeanbeck are coming."
+    },
+    {
+      "key": "msg.call_wait",
+      "value": "You just called them. Wait {0} s."
+    },
+    {
+      "key": "msg.call_nobody",
+      "value": "Nobody can come."
+    },
+    {
+      "key": "msg.call_leave",
+      "value": "Omari and Jeanbeck go back home."
+    },
+    {
+      "key": "interact.enter_house",
+      "value": "Enter the house"
+    },
+    {
+      "key": "interact.leave_house",
+      "value": "Leave the house"
+    },
+    {
+      "key": "bark.home.out.1",
+      "value": "Hey! Get out of my house!"
+    },
+    {
+      "key": "bark.home.out.2",
+      "value": "Thief! Out, now!"
+    },
+    {
+      "key": "bark.home.out.3",
+      "value": "Who let you in?! Out!"
+    },
+    {
+      "key": "bark.home.scared.1",
+      "value": "Please, don't hurt us!"
+    },
+    {
+      "key": "bark.home.scared.2",
+      "value": "Take what you want and go!"
+    },
+    {
+      "key": "bark.home.scared.3",
+      "value": "Who are you? What do you want?"
+    },
+    {
+      "key": "bark.quarrel.a.1",
+      "value": "You still owe me money!"
+    },
+    {
+      "key": "bark.quarrel.a.2",
+      "value": "You were talking about my wife?"
+    },
+    {
+      "key": "bark.quarrel.a.3",
+      "value": "That was my place at the market!"
+    },
+    {
+      "key": "bark.quarrel.b.1",
+      "value": "Me? You're lying!"
+    },
+    {
+      "key": "bark.quarrel.b.2",
+      "value": "Go away, you drunk!"
+    },
+    {
+      "key": "bark.quarrel.b.3",
+      "value": "Say that again, I dare you!"
+    },
+    {
+      "key": "bark.quarrel.fight.1",
+      "value": "That's it!"
+    },
+    {
+      "key": "bark.quarrel.fight.2",
+      "value": "You asked for it!"
+    },
+    {
+      "key": "bark.quarrel.fight.3",
+      "value": "Come here!"
+    },
+    {
+      "key": "bark.quarrel.calm.1",
+      "value": "Forget it. Not worth it."
+    },
+    {
+      "key": "bark.quarrel.calm.2",
+      "value": "Okay, okay... tomorrow."
+    },
+    {
+      "key": "bark.quarrel.calm.3",
+      "value": "Pfff. Leave me alone."
+    },
+    {
+      "key": "pause.resume",
+      "value": "Resume"
+    },
+    {
+      "key": "pause.save",
+      "value": "Save game"
+    },
+    {
+      "key": "pause.load",
+      "value": "Load last save"
+    },
+    {
+      "key": "pause.settings",
+      "value": "Settings"
+    },
+    {
+      "key": "pause.quit",
+      "value": "Quit"
+    },
+    {
+      "key": "set.tab.graphics",
+      "value": "Graphics"
+    },
+    {
+      "key": "set.tab.audio",
+      "value": "Sound"
+    },
+    {
+      "key": "set.tab.controls",
+      "value": "Controls"
+    },
+    {
+      "key": "set.tab.game",
+      "value": "Game"
+    },
+    {
+      "key": "set.back",
+      "value": "Back"
+    },
+    {
+      "key": "set.reset",
+      "value": "Reset everything to default"
+    },
+    {
+      "key": "set.hint",
+      "value": "Arrows or d-pad to change. Esc / B to go back. Changes save automatically."
+    },
+    {
+      "key": "set.keys",
+      "value": "Action"
+    },
+    {
+      "key": "set.fixed_keys",
+      "value": "Fixed: 1-5 weapons, H holster, R reload, G drop, B call Omari and Jeanbeck, Q dodge, Z kick, J objective"
+    },
+    {
+      "key": "set.press_key",
+      "value": "Press a key..."
+    },
+    {
+      "key": "set.on",
+      "value": "On"
+    },
+    {
+      "key": "set.off",
+      "value": "Off"
+    },
+    {
+      "key": "set.low",
+      "value": "Low"
+    },
+    {
+      "key": "set.medium",
+      "value": "Medium"
+    },
+    {
+      "key": "set.high",
+      "value": "High"
+    },
+    {
+      "key": "set.windowed",
+      "value": "Window"
+    },
+    {
+      "key": "set.borderless",
+      "value": "Borderless"
+    },
+    {
+      "key": "set.fullscreen",
+      "value": "Fullscreen"
+    },
+    {
+      "key": "set.unlimited",
+      "value": "Unlimited"
+    },
+    {
+      "key": "set.few",
+      "value": "Few"
+    },
+    {
+      "key": "set.normal",
+      "value": "Normal"
+    },
+    {
+      "key": "set.many",
+      "value": "Many"
+    },
+    {
+      "key": "set.auto",
+      "value": "Automatic"
+    },
+    {
+      "key": "set.keyboard",
+      "value": "Keyboard and mouse"
+    },
+    {
+      "key": "set.controller",
+      "value": "Controller"
+    },
+    {
+      "key": "set.first_person",
+      "value": "First person"
+    },
+    {
+      "key": "set.third_person",
+      "value": "Third person"
+    },
+    {
+      "key": "set.easy",
+      "value": "Easy"
+    },
+    {
+      "key": "set.hard",
+      "value": "Hard"
+    },
+    {
+      "key": "set.never",
+      "value": "Never"
+    },
+    {
+      "key": "set.rare",
+      "value": "Rare"
+    },
+    {
+      "key": "set.often",
+      "value": "Often"
+    },
+    {
+      "key": "set.quality",
+      "value": "Quality preset"
+    },
+    {
+      "key": "set.resolution",
+      "value": "Resolution"
+    },
+    {
+      "key": "set.fullscreen_mode",
+      "value": "Display"
+    },
+    {
+      "key": "set.vsync",
+      "value": "V-Sync"
+    },
+    {
+      "key": "set.fps",
+      "value": "Frame limit"
+    },
+    {
+      "key": "set.render_scale",
+      "value": "Render scale"
+    },
+    {
+      "key": "set.shadows",
+      "value": "Shadows"
+    },
+    {
+      "key": "set.antialiasing",
+      "value": "Anti-aliasing"
+    },
+    {
+      "key": "set.postfx",
+      "value": "Post-processing"
+    },
+    {
+      "key": "set.view_distance",
+      "value": "View distance"
+    },
+    {
+      "key": "set.grass",
+      "value": "Grass"
+    },
+    {
+      "key": "set.people",
+      "value": "People in town"
+    },
+    {
+      "key": "set.fov",
+      "value": "Field of view"
+    },
+    {
+      "key": "set.master",
+      "value": "Master volume"
+    },
+    {
+      "key": "set.effects",
+      "value": "Effects"
+    },
+    {
+      "key": "set.voices",
+      "value": "Voices"
+    },
+    {
+      "key": "set.ambience",
+      "value": "Ambience"
+    },
+    {
+      "key": "set.device",
+      "value": "Play with"
+    },
+    {
+      "key": "set.mouse_sens",
+      "value": "Mouse sensitivity"
+    },
+    {
+      "key": "set.pad_sens",
+      "value": "Controller look speed"
+    },
+    {
+      "key": "set.invert_y",
+      "value": "Invert look up/down"
+    },
+    {
+      "key": "set.vibration",
+      "value": "Controller vibration"
+    },
+    {
+      "key": "set.camera",
+      "value": "Camera"
+    },
+    {
+      "key": "set.language",
+      "value": "Language"
+    },
+    {
+      "key": "set.difficulty",
+      "value": "Difficulty"
+    },
+    {
+      "key": "set.bandits",
+      "value": "Bandits at night"
+    },
+    {
+      "key": "set.quarrels",
+      "value": "Street quarrels"
+    },
+    {
+      "key": "set.detection_bar",
+      "value": "Detection bar"
+    },
+    {
+      "key": "set.hud",
+      "value": "HUD"
+    },
+    {
+      "key": "bind.jump",
+      "value": "Jump"
+    },
+    {
+      "key": "bind.sprint",
+      "value": "Sprint"
+    },
+    {
+      "key": "bind.crouch",
+      "value": "Crouch"
+    },
+    {
+      "key": "bind.interact",
+      "value": "Use / talk"
+    },
+    {
+      "key": "bind.view",
+      "value": "Change camera"
+    },
+    {
+      "key": "bind.flashlight",
+      "value": "Torch"
+    },
+    {
+      "key": "bind.inventory",
+      "value": "Inventory"
+    },
+    {
+      "key": "bind.map",
+      "value": "Map"
+    },
+    {
+      "key": "npc.soldier",
+      "value": "Katanyama soldier"
+    },
+    {
+      "key": "coldopen.place",
+      "value": "SAKE, NORTH KIVU   02:47"
+    },
+    {
+      "key": "coldopen.earlier",
+      "value": "8 HOURS EARLIER"
+    },
+    {
+      "key": "interact.give_up",
+      "value": "Give up (go with them)"
+    },
+    {
+      "key": "msg.katanyama_arrest",
+      "value": "The Katanyama want you in their army. Give up (E)... or run."
+    },
+    {
+      "key": "capture.title",
+      "value": "Taken by the Katanyama"
+    },
+    {
+      "key": "capture.body",
+      "value": "They put a gun in your hands and took you away, like so many others.\nBack to your last save."
+    },
+    {
+      "key": "bark.katanyama.arrest.1",
+      "value": "You! Stop! On your knees!"
+    },
+    {
+      "key": "bark.katanyama.arrest.2",
+      "value": "Young man! You're coming with us. Now!"
+    },
+    {
+      "key": "bark.katanyama.arrest.3",
+      "value": "Don't move! You'll fight for us now!"
+    },
+    {
+      "key": "bark.katanyama.conscript.1",
+      "value": "You! You're coming with us. You'll fight for the Katanyama."
+    },
+    {
+      "key": "bark.katanyama.conscript.2",
+      "value": "Strong arms... good. Walk. You're a soldier now."
+    },
+    {
+      "key": "bark.katanyama.conscript.3",
+      "value": "Hands up. You join us, or you die here."
+    },
+    {
+      "key": "bark.civ.comply.1",
+      "value": "Okay... okay, don't shoot."
+    },
+    {
+      "key": "bark.civ.comply.2",
+      "value": "Please... my mother... okay, I'm coming."
+    },
+    {
+      "key": "bark.civ.comply.3",
+      "value": "Don't shoot, I'm coming!"
+    },
+    {
+      "key": "bark.civ.refuse.1",
+      "value": "Never! I won't fight for you!"
+    },
+    {
+      "key": "bark.civ.refuse.2",
+      "value": "No! Leave me!"
+    },
+    {
+      "key": "bark.civ.refuse.3",
+      "value": "I'd rather die!"
+    },
+    {
+      "key": "montage.goma",
+      "value": "Goma in the distance..."
+    },
+    {
+      "key": "montage.road",
+      "value": "The road to Goma..."
+    },
+    {
+      "key": "montage.obstacles",
+      "value": "Obstacles on the way..."
+    },
+    {
+      "key": "montage.forest",
+      "value": "Through the forest..."
+    },
+    {
+      "key": "montage.leave",
+      "value": "Leaving Sake..."
+    },
+    {
+      "key": "montage.hours",
+      "value": "8 HOURS"
+    },
+    {
+      "key": "montage.earlier",
+      "value": "EARLIER..."
+    },
+    {
+      "key": "montage.day",
+      "value": "DAY"
+    },
+    {
+      "key": "set.ao",
+      "value": "Ambient occlusion"
+    },
+    {
+      "key": "interact.car",
+      "value": "Drive"
+    },
+    {
+      "key": "hint.car",
+      "value": "W/S gas and brake, A/D steer, Space handbrake, H horn, E get out"
+    },
+    {
+      "key": "hint.car_slow",
+      "value": "Slow down to get out"
+    },
+    {
+      "key": "obj.reach_family",
+      "value": "Reach your family's house without being seen"
+    },
+    {
+      "key": "obj.leave_sake",
+      "value": "Find a way out of Sake"
+    },
+    {
+      "key": "hint.sleep",
+      "value": "Sleep"
+    },
+    {
+      "key": "night.later",
+      "value": "4 HOURS LATER"
+    },
+    {
+      "key": "night.time",
+      "value": "02:00"
+    },
+    {
+      "key": "act1.end",
+      "value": "END OF ACT I"
+    },
+    {
+      "key": "sign.goma",
+      "value": "GOMA 23 km"
+    },
+    {
+      "key": "hint.sleep_early",
+      "value": "Too early to sleep: bedtime is from 21:00 (9 p.m.)"
+    },
+    {
+      "key": "npc.habitant",
+      "value": "Resident"
+    },
+    {
+      "key": "night.failed",
+      "value": "MISSION FAILED"
+    },
+    {
+      "key": "night.late",
+      "value": "Too late: they reached your family before you."
+    },
+    {
+      "key": "night.killed",
+      "value": "KILLED"
+    },
+    {
+      "key": "house.bed",
+      "value": "Bed"
+    },
+    {
+      "key": "house.radio",
+      "value": "Radio"
+    },
+    {
+      "key": "house.table",
+      "value": "Table"
+    },
+    {
+      "key": "house.chair",
+      "value": "Chair"
+    },
+    {
+      "key": "house.switch",
+      "value": "Light switch"
+    },
+    {
+      "key": "house.water",
+      "value": "Water (jerrycans)"
+    },
+    {
+      "key": "house.crate",
+      "value": "Crate"
+    },
+    {
+      "key": "night.present",
+      "value": "BACK TO THE PRESENT"
+    },
+    {
+      "key": "hint.letter",
+      "value": "[E]  Put the letter down"
+    },
+    {
+      "key": "letter.body",
+      "value": "Lwano,\n\nWe could not wait for you. The Katanyama came to the house tonight and took Omari. We tried to stop them, but there were too many. We don't know where they have taken him. We don't know what to do.\n\nWe have all left for Goma. Find a way out of Sake and come to us there.\n\nForgive us for leaving you behind. We love you.\n\nPapa and Maman"
+    },
+    {
+      "key": "obj.take_car",
+      "value": "Take the abandoned car"
+    },
+    {
+      "key": "obj.drive_goma",
+      "value": "Drive to Goma"
+    },
+    {
+      "key": "road.title",
+      "value": "THE ROAD TO GOMA"
+    },
+    {
+      "key": "road.time",
+      "value": "03:10"
+    },
+    {
+      "key": "goma.title",
+      "value": "GOMA"
+    },
+    {
+      "key": "goma.morning",
+      "value": "The next morning"
+    },
+    {
+      "key": "intro.letter",
+      "value": "North Kivu, eastern Congo.\n\nFor thirty years the hills around Lake Kivu have not known real peace. Armed groups come and go. The people stay, and they pay.\n\nIn Sake, a small town on the road to Goma, Lwano lives on his own, a few streets from his family.\n\nTonight the Katanyama have come into the town. They are taking people.\n\nLwano has to reach his family before they do."
+    },
+    {
+      "key": "night.place",
+      "value": "SAKE, NORTH KIVU"
+    },
+    {
+      "key": "hint.continue",
+      "value": "[E]  Continue"
+    },
+    {
+      "key": "obj.read_letter",
+      "value": "Read the letter on the table"
+    },
+    {
+      "key": "interact.letter",
+      "value": "Read the letter"
+    },
+    {
+      "key": "hint.read_letter",
+      "value": "[E]  Read the letter"
+    }
+  ]
+}

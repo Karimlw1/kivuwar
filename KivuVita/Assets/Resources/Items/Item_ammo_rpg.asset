@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f81948d2c10081b48bb0453d6c4ca119, type: 3}
+  m_Name: Item_ammo_rpg
+  m_EditorClassIdentifier: 
+  id: ammo_rpg
+  nameKey: item.ammo_rpg.name
+  descriptionKey: item.ammo_rpg.desc
+  icon: {fileID: 0}
+  maxStack: 4
+  useType: 0
+  restoreHealth: 0
+  restoreFood: 0
+  restoreWater: 0
+  restoreStamina: 0
+  placeholderColor: {r: 0.25, g: 0.3, b: 0.2, a: 1}
+  placeholderSize: {x: 0.12, y: 0.12, z: 0.7}

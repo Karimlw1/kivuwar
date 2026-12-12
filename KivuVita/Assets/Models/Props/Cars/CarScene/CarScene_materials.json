@@ -1,0 +1,229 @@
+{
+ "materials": {
+  "body": {
+   "image": "body_Base_Color.png",
+   "color": [
+    0.8980392813682556,
+    0.35686275362968445,
+    0.027450982481241226,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.6000000834465027,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "body_Normal_DirectX.png",
+   "normal_dx": 1
+  },
+  "chest": {
+   "image": null,
+   "color": [
+    0.5882353186607361,
+    0.5882353186607361,
+    0.5882353186607361,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "chest_low_2_PolyUnwrapperCheckerMaterial_N.png"
+  },
+  "chrome": {
+   "image": null,
+   "color": [
+    0.5882353186607361,
+    0.5882353186607361,
+    0.5882353186607361,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "glass": {
+   "image": "glass_Base_Color.png",
+   "color": [
+    0.44705885648727417,
+    0.6509804129600525,
+    0.8823530077934265,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.6000000834465027,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "glass_Normal_DirectX.png",
+   "normal_dx": 1
+  },
+  "interior": {
+   "image": "interior_Base_Color.png",
+   "color": [
+    0.5490196347236633,
+    0.9294118285179138,
+    0.21176472306251526,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "lantern_wall_base_1": {
+   "image": "lantern_wall_base_1_Normal_DirectX.tif",
+   "color": [
+    0.5882353186607361,
+    0.5882353186607361,
+    0.5882353186607361,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "lantern_wall_base_1_Normal_DirectX.jpeg",
+   "normal_dx": 1
+  },
+  "lantern_wall_base_2": {
+   "image": "lantern_wall_base_2_Normal_DirectX.tif",
+   "color": [
+    0.5882353186607361,
+    0.5882353186607361,
+    0.5882353186607361,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "lantern_wall_glass_1": {
+   "image": null,
+   "color": [
+    0.5882353186607361,
+    0.5882353186607361,
+    0.5882353186607361,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "lights": {
+   "image": "lights_Base_Color.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "number": {
+   "image": "number_Base_Color.png",
+   "color": [
+    0.5882353186607361,
+    0.5882353186607361,
+    0.5882353186607361,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "number_Normal_DirectX.png",
+   "normal_dx": 1
+  },
+  "rubber": {
+   "image": null,
+   "color": [
+    0.0784313753247261,
+    0.0784313753247261,
+    0.0784313753247261,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.6000000834465027,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "shadow": {
+   "image": null,
+   "color": [
+    0.5882353186607361,
+    0.5882353186607361,
+    0.5882353186607361,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "wheels": {
+   "image": "wheels_Base_Color.png",
+   "color": [
+    0.11764706671237946,
+    0.11764706671237946,
+    0.11764706671237946,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "wheels_Normal_DirectX.png",
+   "normal_dx": 1
+  }
+ },
+ "cars": [
+  {
+   "file": "CarScene_carbody.fbx",
+   "tris": 15410,
+   "ratio": 1.0
+  },
+  {
+   "file": "CarScene_interior01.fbx",
+   "tris": 5684,
+   "ratio": 1.0
+  },
+  {
+   "file": "CarScene_bottom.fbx",
+   "tris": 407,
+   "ratio": 1.0
+  },
+  {
+   "file": "CarScene_numberplate.fbx",
+   "tris": 312,
+   "ratio": 1.0
+  }
+ ],
+ "log": [
+  "removed flat/shadow: shadowplane"
+ ]
+}

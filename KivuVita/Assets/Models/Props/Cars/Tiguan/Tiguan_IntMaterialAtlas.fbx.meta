@@ -1,0 +1,318 @@
+fileFormatVersion: 2
+guid: 6bfa308cb0ec4954cbbd1d5b834fdd6e
+ModelImporter:
+  serializedVersion: 24000
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Airbag Tag [a7efe327]'
+    second: {fileID: 2100000, guid: 79e536eab82aca940a7af7c9f6fc1488, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Airbags [e1855a52] (source UV missing)
+    second: {fileID: 2100000, guid: bcc6013207d2f104ba34d92927fcc086, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Ambilight Tiguan Legroom [r4gu4pz2]'
+    second: {fileID: 2100000, guid: bff291fc6f95edc4cb21eec2002fcb7f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Ambilight Tiguan MY25 DashDisplay [zvu6b1fq]'
+    second: {fileID: 2100000, guid: ec431843f005ba44c966f7ce179a2a91, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Ambilight Tiguan MY25 Speedometer [666eq7kd]'
+    second: {fileID: 2100000, guid: 71fd22b995f274b4ab5b4b7942460ecf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Ambilight Tiguan [db31ca7e]'
+    second: {fileID: 2100000, guid: 0345eb603b90c7e42ba1b62bd83837a5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Fabric TPD2ZA [lbdkptr4]'
+    second: {fileID: 2100000, guid: 5f4f45c75b0f7c540b316e7d74033288, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Glow Main Warm [27cu4ji0]'
+    second: {fileID: 2100000, guid: 7602c95a0365dc84eaa3aaa1321ac4d9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Int Black Synthetic Fabric [lztxptc6]'
+    second: {fileID: 2100000, guid: 78e589960056c024f9c5866a52a99a8c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Int Carpet Bottom [d483233d]'
+    second: {fileID: 2100000, guid: cf084b4444c9cef40a5d1eff0105a771, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Int Carpet Storage [7d593573]'
+    second: {fileID: 2100000, guid: 97f021d4d4d7e5546af34dc267eb8870, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Int SW Stitching Black [59853944]'
+    second: {fileID: 2100000, guid: 6c249ca193f1c3342a5f9209fee5c4e0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Int Seatbelt [302aaa32]'
+    second: {fileID: 2100000, guid: 4b9a4358f40af1f42aba07103d049cf2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Leather Smooth BPE6C3 [aaf0d5fa]'
+    second: {fileID: 2100000, guid: 83da098895b91d2498b5210290d57252, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Leather Smooth BPE6C3 [aaf0d5fa].001
+    second: {fileID: 2100000, guid: 1172deff3289493468d5b1292c6287f6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Leather Smooth Black [430d14a8]'
+    second: {fileID: 2100000, guid: ccef171acb5501f42b0fcb2dd1c1d7da, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Leather Smooth Black [430d14a8].001
+    second: {fileID: 2100000, guid: 228d34ed868e9e24cb608ea5f7521bbc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Leather Smooth Brown Light [rcdnt8pc]'
+    second: {fileID: 2100000, guid: 5fb12fe9bc9d05141a8900b514ed73c7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Leather Smooth Grey [900b2a19]'
+    second: {fileID: 2100000, guid: 6c8279768a8814c46836829608f7b123, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Leather Smooth Perforated Black [44533c9f]'
+    second: {fileID: 2100000, guid: 8eba63be004ecef4e83514fa90708269, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Leather Smooth Perforated Brown Light [ycduzqlo]'
+    second: {fileID: 2100000, guid: 2d8acef9310625f4da0965776168451e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Material Atlas [6e44401f]'
+    second: {fileID: 2100000, guid: ec8dc90094c2cba45a816e366f843035, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material Atlas [6e44401f].001
+    second: {fileID: 2100000, guid: 9335f93f8ea61244bbc651367bcf1e74, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Mirror [ddg3xe4x]'
+    second: {fileID: 2100000, guid: 98879a11798cf514ab0496485e19ec71, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Nubs Diamonds [qafsjfuj]'
+    second: {fileID: 2100000, guid: 33302fdd9cc7f0c49b029ff5b44d4061, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Pillars Dark [b7e70903]'
+    second: {fileID: 2100000, guid: 592eae14c3797a649a4d5bbe2cc03321, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Reflector Red [043760da]'
+    second: {fileID: 2100000, guid: 79588c4a173ad7e43966b3a32a113863, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Roofliner Dark [5ca7a3f6]'
+    second: {fileID: 2100000, guid: 6aa9e959b1c9f414c9fcc767fc813afb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Speaker Black A [7f53ec8e]'
+    second: {fileID: 2100000, guid: bab287f4cd965e14eae07cf3196cc268, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Speaker Black B [5b2cb54f]'
+    second: {fileID: 2100000, guid: 06a93d8997afdf240be0eaf26b58b2a4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Steering Wheel L4X81U [kd74emtd]'
+    second: {fileID: 2100000, guid: f3ebc7b4d5c31d14993bfeb720755b3b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Stitching Beige [j6ayrpzk]'
+    second: {fileID: 2100000, guid: ee36f537bd6cf1f4e8dd8f0c585f0c02, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Stitching Black [b2124bc2]'
+    second: {fileID: 2100000, guid: 34437a5d636b6c34da3f077c3df80423, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stitching Black [b2124bc2].001
+    second: {fileID: 2100000, guid: b7ab26355832b6c449665f9ecb480d62, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Stitching White [053e7a9e]'
+    second: {fileID: 2100000, guid: de9620412973a6d4ca4ee46505ef9a16, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Sun Visor Black [2978afea]'
+    second: {fileID: 2100000, guid: 067ce7487acfe6b4980c0120233a55cf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Tiguan MY25 Cockpit Ambilight [vsnivdc8]'
+    second: {fileID: 2100000, guid: a70fa6f2b656e9045acd8f3f9941b267, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Tiguan MY25 Display [4m0jyze4]'
+    second: {fileID: 2100000, guid: cc16da5e6bcd74849adf9c43a7e5cec9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Tiguan MY25 Int Doors Ambilight [6s3db37k]'
+    second: {fileID: 2100000, guid: e32a6252f5c20d846ace7a058965418d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Tiguan MY25 Speedometer [zlihtlkb]'
+    second: {fileID: 2100000, guid: ef337793c3abdd34ca4b595a3363ce35, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Windows Int [stvrpgnt]'
+    second: {fileID: 2100000, guid: c88d12d4e23a0d7479262c4324d10434, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Wood Trim (HLKA53) Tiguan MY25 [km4id7pe]'
+    second: {fileID: 2100000, guid: 9ccb92f72ca130148b84e4220c39b9ca, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

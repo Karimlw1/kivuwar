@@ -1,0 +1,1488 @@
+{
+  "entries": [
+    {
+      "key": "interact.door.open",
+      "value": "Ouvrir la porte"
+    },
+    {
+      "key": "interact.door.close",
+      "value": "Fermer la porte"
+    },
+    {
+      "key": "interact.door.locked",
+      "value": "Verrouillée"
+    },
+    {
+      "key": "interact.light.on",
+      "value": "Allumer la lumière"
+    },
+    {
+      "key": "interact.light.off",
+      "value": "Éteindre la lumière"
+    },
+    {
+      "key": "interact.light.nopower",
+      "value": "Pas d'électricité"
+    },
+    {
+      "key": "interact.pickup",
+      "value": "Prendre {0}"
+    },
+    {
+      "key": "hud.health",
+      "value": "Santé"
+    },
+    {
+      "key": "hud.food",
+      "value": "Nourriture"
+    },
+    {
+      "key": "hud.water",
+      "value": "Eau"
+    },
+    {
+      "key": "ui.inventory.title",
+      "value": "Inventaire"
+    },
+    {
+      "key": "ui.inventory.capacity",
+      "value": "{0} / {1} emplacements utilisés"
+    },
+    {
+      "key": "ui.inventory.hint",
+      "value": "Tab ou Échap pour fermer"
+    },
+    {
+      "key": "ui.inventory.use",
+      "value": "Utiliser"
+    },
+    {
+      "key": "ui.inventory.drop",
+      "value": "Déposer"
+    },
+    {
+      "key": "ui.inventory.empty",
+      "value": "Vide"
+    },
+    {
+      "key": "ui.inventory.select",
+      "value": "Choisissez un objet."
+    },
+    {
+      "key": "msg.inventory_full",
+      "value": "Plus de place. Déposez d'abord quelque chose."
+    },
+    {
+      "key": "msg.cannot_use",
+      "value": "Impossible de l'utiliser pour l'instant."
+    },
+    {
+      "key": "msg.no_flashlight",
+      "value": "Vous n'avez pas de lampe torche."
+    },
+    {
+      "key": "msg.saved",
+      "value": "Partie sauvegardée"
+    },
+    {
+      "key": "msg.save_failed",
+      "value": "Échec de la sauvegarde"
+    },
+    {
+      "key": "msg.no_save",
+      "value": "Aucune sauvegarde pour l'instant"
+    },
+    {
+      "key": "msg.loaded",
+      "value": "Partie chargée"
+    },
+    {
+      "key": "msg.checkpoint",
+      "value": "Point de contrôle"
+    },
+    {
+      "key": "msg.died",
+      "value": "Vous n'avez pas survécu."
+    },
+    {
+      "key": "item.water_bottle.name",
+      "value": "Bouteille d'eau"
+    },
+    {
+      "key": "item.water_bottle.desc",
+      "value": "De l'eau potable. Étanche la soif."
+    },
+    {
+      "key": "item.canned_food.name",
+      "value": "Haricots en conserve"
+    },
+    {
+      "key": "item.canned_food.desc",
+      "value": "Assez pour un repas. Calme la faim."
+    },
+    {
+      "key": "item.first_aid_kit.name",
+      "value": "Trousse de secours"
+    },
+    {
+      "key": "item.first_aid_kit.desc",
+      "value": "Bandages et antiseptique. Rend de la santé."
+    },
+    {
+      "key": "item.flashlight.name",
+      "value": "Lampe torche"
+    },
+    {
+      "key": "item.flashlight.desc",
+      "value": "Appuyez sur F pour l'allumer ou l'éteindre."
+    },
+    {
+      "key": "item.radio.name",
+      "value": "Radio"
+    },
+    {
+      "key": "item.radio.desc",
+      "value": "Une petite radio à piles. Les nouvelles passent peut-être encore."
+    },
+    {
+      "key": "item.documents.name",
+      "value": "Papiers d'identité"
+    },
+    {
+      "key": "item.documents.desc",
+      "value": "Vos papiers. Très difficiles à remplacer."
+    },
+    {
+      "key": "item.family_photo.name",
+      "value": "Photo de famille"
+    },
+    {
+      "key": "item.family_photo.desc",
+      "value": "Votre famille, tous réunis."
+    },
+    {
+      "key": "item.blanket.name",
+      "value": "Couverture"
+    },
+    {
+      "key": "item.blanket.desc",
+      "value": "Vous garde au chaud la nuit."
+    },
+    {
+      "key": "item.knife.name",
+      "value": "Couteau de cuisine"
+    },
+    {
+      "key": "item.knife.desc",
+      "value": "Pour couper la corde, le tissu et la nourriture."
+    },
+    {
+      "key": "item.machete.name",
+      "value": "Machette"
+    },
+    {
+      "key": "item.machete.desc",
+      "value": "Pour se frayer un chemin dans la brousse."
+    },
+    {
+      "key": "map.title",
+      "value": "Sake — la carte de Lwano"
+    },
+    {
+      "key": "map.hint",
+      "value": "M ou Échap : fermer la carte"
+    },
+    {
+      "key": "map.home",
+      "value": "Maison"
+    },
+    {
+      "key": "map.road",
+      "value": "Route principale"
+    },
+    {
+      "key": "map.market",
+      "value": "Marché"
+    },
+    {
+      "key": "map.church",
+      "value": "Église"
+    },
+    {
+      "key": "map.river",
+      "value": "Rivière"
+    },
+    {
+      "key": "map.bridge",
+      "value": "Pont"
+    },
+    {
+      "key": "map.farm",
+      "value": "Champ"
+    },
+    {
+      "key": "map.bananas",
+      "value": "Bananeraie"
+    },
+    {
+      "key": "map.bigtree",
+      "value": "Grand arbre"
+    },
+    {
+      "key": "interact.talk",
+      "value": "Parler"
+    },
+    {
+      "key": "npc.papa",
+      "value": "Papa"
+    },
+    {
+      "key": "npc.maman",
+      "value": "Maman"
+    },
+    {
+      "key": "npc.omari",
+      "value": "Omari"
+    },
+    {
+      "key": "npc.jeanbeck",
+      "value": "Jeanbeck"
+    },
+    {
+      "key": "map.family",
+      "value": "Famille"
+    },
+    {
+      "key": "talk.papa.1",
+      "value": "Papa : Ne rentre pas trop tard, mon fils."
+    },
+    {
+      "key": "talk.papa.2",
+      "value": "Papa : La radio dit que ça ne va pas bien vers Kibumba. Garde les yeux ouverts."
+    },
+    {
+      "key": "talk.maman.1",
+      "value": "Maman : La nourriture est presque prête. Va te laver les mains."
+    },
+    {
+      "key": "talk.maman.2",
+      "value": "Maman : Lwano, tu as maigri. Mange bien ce soir, hein ?"
+    },
+    {
+      "key": "talk.omari.1",
+      "value": "Omari : Petit frère ! T'étais où ? Maman te cherchait."
+    },
+    {
+      "key": "talk.omari.2",
+      "value": "Omari : Demain tu viens avec moi au marché. Pas d'excuses."
+    },
+    {
+      "key": "talk.jeanbeck.1",
+      "value": "Jeanbeck : Foot au grand arbre demain ? Je vais encore te battre, kkk."
+    },
+    {
+      "key": "talk.jeanbeck.2",
+      "value": "Jeanbeck : Tu ne connais toujours pas le raccourci par les bananiers ? Suis-moi un jour."
+    },
+    {
+      "key": "talk.town.1",
+      "value": "Habari ya jioni ! (Bonsoir !)"
+    },
+    {
+      "key": "talk.town.2",
+      "value": "Les haricots ont encore augmenté au marché. La vie est dure."
+    },
+    {
+      "key": "talk.town.3",
+      "value": "On dit que des militaires bougent sur la route de Goma."
+    },
+    {
+      "key": "talk.town.4",
+      "value": "Salue ta maman de ma part, hein."
+    },
+    {
+      "key": "talk.town.5",
+      "value": "Le courant est encore parti. Comme d'habitude."
+    },
+    {
+      "key": "talk.town.6",
+      "value": "Sake est calme ce soir... trop calme."
+    },
+    {
+      "key": "obj.header",
+      "value": "Objectif"
+    },
+    {
+      "key": "obj.find_family",
+      "value": "Va à la maison familiale"
+    },
+    {
+      "key": "obj.talk_omari",
+      "value": "Parle à Omari"
+    },
+    {
+      "key": "obj.go_home",
+      "value": "Rentre chez toi"
+    },
+    {
+      "key": "obj.sleep",
+      "value": "Va te coucher (à partir de 21h)"
+    },
+    {
+      "key": "ui.continue",
+      "value": "E   continuer"
+    },
+    {
+      "key": "npc.lwano",
+      "value": "Lwano"
+    },
+    {
+      "key": "npc.radio",
+      "value": "Radio"
+    },
+    {
+      "key": "npc.katanyama",
+      "value": "Soldat Katanyama"
+    },
+    {
+      "key": "item.omari_bracelet.name",
+      "value": "Le bracelet d'Omari"
+    },
+    {
+      "key": "item.omari_bracelet.desc",
+      "value": "Papa l'a donné à Omari quand il était jeune. Omari t'a demandé de le garder."
+    },
+    {
+      "key": "msg.received.omari_bracelet",
+      "value": "Reçu : le bracelet d'Omari"
+    },
+    {
+      "key": "obj.join_omari",
+      "value": "Retrouve Omari chez Jeanbeck"
+    },
+    {
+      "key": "weapon.pkm",
+      "value": "Mitrailleuse PKM"
+    },
+    {
+      "key": "weapon.rpg7",
+      "value": "RPG-7"
+    },
+    {
+      "key": "weapon.ak47",
+      "value": "AK-47"
+    },
+    {
+      "key": "weapon.fal",
+      "value": "FN FAL"
+    },
+    {
+      "key": "weapon.sks",
+      "value": "SKS"
+    },
+    {
+      "key": "weapon.shotgun",
+      "value": "Fusil à pompe"
+    },
+    {
+      "key": "weapon.makarov",
+      "value": "Makarov"
+    },
+    {
+      "key": "weapon.tt33",
+      "value": "TT-33"
+    },
+    {
+      "key": "weapon.machete",
+      "value": "Machette"
+    },
+    {
+      "key": "weapon.knife",
+      "value": "Couteau"
+    },
+    {
+      "key": "weapon.tier",
+      "value": "niveau"
+    },
+    {
+      "key": "weapon.reloading",
+      "value": "Rechargement"
+    },
+    {
+      "key": "weapon.reload_hint",
+      "value": "R  recharger"
+    },
+    {
+      "key": "weapon.empty",
+      "value": "Plus de munitions"
+    },
+    {
+      "key": "weapon.hands",
+      "value": "Mains nues"
+    },
+    {
+      "key": "interact.take",
+      "value": "Prendre"
+    },
+    {
+      "key": "msg.no_ammo",
+      "value": "Plus de munitions pour cette arme"
+    },
+    {
+      "key": "msg.no_weapon_tier.1",
+      "value": "Pas d'arme lourde (niveau 1)"
+    },
+    {
+      "key": "msg.no_weapon_tier.2",
+      "value": "Pas de fusil d'assaut (niveau 2)"
+    },
+    {
+      "key": "msg.no_weapon_tier.3",
+      "value": "Pas de fusil (niveau 3)"
+    },
+    {
+      "key": "msg.no_weapon_tier.4",
+      "value": "Pas d'arme de poing (niveau 4)"
+    },
+    {
+      "key": "msg.no_weapon_tier.5",
+      "value": "Pas d'arme blanche (niveau 5)"
+    },
+    {
+      "key": "item.ammo_762x39.name",
+      "value": "Cartouches 7,62×39 (AK-47, SKS)"
+    },
+    {
+      "key": "item.ammo_762x51.name",
+      "value": "Cartouches 7,62×51 (FAL)"
+    },
+    {
+      "key": "item.ammo_762x54.name",
+      "value": "Bande 7,62×54R (PKM)"
+    },
+    {
+      "key": "item.ammo_12g.name",
+      "value": "Cartouches calibre 12"
+    },
+    {
+      "key": "item.ammo_9x18.name",
+      "value": "Cartouches 9×18 (Makarov)"
+    },
+    {
+      "key": "item.ammo_762x25.name",
+      "value": "Cartouches 7,62×25 (TT-33)"
+    },
+    {
+      "key": "item.ammo_rpg.name",
+      "value": "Roquette RPG"
+    },
+    {
+      "key": "item.ammo_762x39.desc",
+      "value": "Munitions. Chaque tir compte : elles s'épuisent."
+    },
+    {
+      "key": "item.ammo_762x51.desc",
+      "value": "Munitions. Chaque tir compte : elles s'épuisent."
+    },
+    {
+      "key": "item.ammo_762x54.desc",
+      "value": "Munitions. Chaque tir compte : elles s'épuisent."
+    },
+    {
+      "key": "item.ammo_12g.desc",
+      "value": "Munitions. Chaque tir compte : elles s'épuisent."
+    },
+    {
+      "key": "item.ammo_9x18.desc",
+      "value": "Munitions. Chaque tir compte : elles s'épuisent."
+    },
+    {
+      "key": "item.ammo_762x25.desc",
+      "value": "Munitions. Chaque tir compte : elles s'épuisent."
+    },
+    {
+      "key": "item.ammo_rpg.desc",
+      "value": "Munitions. Chaque tir compte : elles s'épuisent."
+    },
+    {
+      "key": "npc.townsperson",
+      "value": "Habitant"
+    },
+    {
+      "key": "npc.townswoman",
+      "value": "Habitante"
+    },
+    {
+      "key": "npc.guard",
+      "value": "Veilleur"
+    },
+    {
+      "key": "npc.bandit",
+      "value": "Bandit"
+    },
+    {
+      "key": "interact.handover",
+      "value": "Donner tes affaires"
+    },
+    {
+      "key": "msg.bandits",
+      "value": "Des bandits ! Donne quelque chose (E), bats-toi ou fuis."
+    },
+    {
+      "key": "msg.robbed",
+      "value": "Ils ont pris une partie de tes affaires."
+    },
+    {
+      "key": "msg.robbed_nothing",
+      "value": "Tu n'as rien à donner."
+    },
+    {
+      "key": "bark.fight.start.1",
+      "value": "Tu veux te battre ? Viens !"
+    },
+    {
+      "key": "bark.fight.start.2",
+      "value": "Ne me touche pas !"
+    },
+    {
+      "key": "bark.fight.start.3",
+      "value": "Eh ! Tu vas voir !"
+    },
+    {
+      "key": "bark.fight.down.1",
+      "value": "Ça suffit... ça suffit !"
+    },
+    {
+      "key": "bark.fight.down.2",
+      "value": "Aïe... ma tête..."
+    },
+    {
+      "key": "bark.fight.down.3",
+      "value": "D'accord, tu as gagné !"
+    },
+    {
+      "key": "bark.fight.won.1",
+      "value": "Rentre chez toi !"
+    },
+    {
+      "key": "bark.fight.won.2",
+      "value": "Reste par terre !"
+    },
+    {
+      "key": "bark.fight.won.3",
+      "value": "La prochaine fois, réfléchis."
+    },
+    {
+      "key": "bark.guard.stop.1",
+      "value": "Arrête-toi là !"
+    },
+    {
+      "key": "bark.guard.stop.2",
+      "value": "Hé ! Laisse-le tranquille !"
+    },
+    {
+      "key": "bark.guard.stop.3",
+      "value": "Pas ici, pas dans ma rue !"
+    },
+    {
+      "key": "bark.bandit.attack.1",
+      "value": "Tu l'as cherché !"
+    },
+    {
+      "key": "bark.bandit.attack.2",
+      "value": "Attrapez-le !"
+    },
+    {
+      "key": "bark.bandit.attack.3",
+      "value": "Trop tard, mon ami !"
+    },
+    {
+      "key": "bark.bandit.demand.1",
+      "value": "Hé toi ! Vide ton sac. Maintenant."
+    },
+    {
+      "key": "bark.bandit.demand.2",
+      "value": "Donne ce que tu as et tu repars."
+    },
+    {
+      "key": "bark.bandit.demand.3",
+      "value": "Doucement... l'argent, la nourriture. Donne."
+    },
+    {
+      "key": "bark.bandit.scared.1",
+      "value": "Attends... c'est lui. Laisse-le."
+    },
+    {
+      "key": "bark.bandit.scared.2",
+      "value": "Pas lui. On y va."
+    },
+    {
+      "key": "bark.bandit.scared.3",
+      "value": "Laisse tomber, il est fou."
+    },
+    {
+      "key": "bark.bandit.giveup.1",
+      "value": "Cours, lapin, cours !"
+    },
+    {
+      "key": "bark.bandit.giveup.2",
+      "value": "Laisse-le partir."
+    },
+    {
+      "key": "bark.bandit.giveup.3",
+      "value": "On te retrouvera une autre nuit."
+    },
+    {
+      "key": "bark.bandit.hurry.1",
+      "value": "Je ne demande pas deux fois !"
+    },
+    {
+      "key": "bark.bandit.hurry.2",
+      "value": "Plus vite !"
+    },
+    {
+      "key": "bark.bandit.hurry.3",
+      "value": "Ne me fâche pas."
+    },
+    {
+      "key": "bark.bandit.thanks.1",
+      "value": "Bien. Maintenant disparais."
+    },
+    {
+      "key": "bark.bandit.thanks.2",
+      "value": "Homme sage."
+    },
+    {
+      "key": "bark.bandit.thanks.3",
+      "value": "Va. Et tu n'as rien vu."
+    },
+    {
+      "key": "bark.katanyama.attack.1",
+      "value": "Là ! Tirez !"
+    },
+    {
+      "key": "bark.katanyama.attack.2",
+      "value": "Ne le laissez pas fuir !"
+    },
+    {
+      "key": "bark.katanyama.attack.3",
+      "value": "Halte ! Les mains en l'air !"
+    },
+    {
+      "key": "bark.civ.flee.1",
+      "value": "Courez ! Courez !"
+    },
+    {
+      "key": "bark.civ.flee.2",
+      "value": "Au secours ! Au secours !"
+    },
+    {
+      "key": "bark.civ.flee.3",
+      "value": "Laissez-moi tranquille !"
+    },
+    {
+      "key": "bark.civ.dont_shoot.1",
+      "value": "Ne tire pas ! S'il te plaît !"
+    },
+    {
+      "key": "bark.civ.dont_shoot.2",
+      "value": "Je n'ai rien !"
+    },
+    {
+      "key": "bark.civ.dont_shoot.3",
+      "value": "S'il te plaît, j'ai des enfants !"
+    },
+    {
+      "key": "bark.crowd.1",
+      "value": "Frappe-le ! Frappe-le !"
+    },
+    {
+      "key": "bark.crowd.2",
+      "value": "Ooh ! Tu as vu ça ?"
+    },
+    {
+      "key": "bark.crowd.3",
+      "value": "Bagarre ! Bagarre !"
+    },
+    {
+      "key": "bark.katanyama.suspect.1",
+      "value": "Qui est là ?"
+    },
+    {
+      "key": "bark.katanyama.suspect.2",
+      "value": "J'ai vu quelque chose... là-bas."
+    },
+    {
+      "key": "bark.katanyama.suspect.3",
+      "value": "Sors ! Doucement !"
+    },
+    {
+      "key": "bark.katanyama.nothing.1",
+      "value": "Rien. Juste un chien."
+    },
+    {
+      "key": "bark.katanyama.nothing.2",
+      "value": "Laisse tomber, on avance."
+    },
+    {
+      "key": "bark.katanyama.nothing.3",
+      "value": "Ça doit être le vent."
+    },
+    {
+      "key": "msg.katanyama_in",
+      "value": "Les soldats Katanyama sont dans les rues. Reste bas, reste dans l'ombre."
+    },
+    {
+      "key": "msg.katanyama_out",
+      "value": "Les soldats se sont retirés."
+    },
+    {
+      "key": "msg.no_money",
+      "value": "Pas assez de NSG Cash."
+    },
+    {
+      "key": "interact.shop",
+      "value": "Acheter / demander du travail"
+    },
+    {
+      "key": "interact.deliver",
+      "value": "Remettre le colis"
+    },
+    {
+      "key": "shop.title",
+      "value": "Étal du marché"
+    },
+    {
+      "key": "shop.you_have",
+      "value": "Tu as"
+    },
+    {
+      "key": "shop.water",
+      "value": "Eau potable"
+    },
+    {
+      "key": "shop.food",
+      "value": "Nourriture de base"
+    },
+    {
+      "key": "shop.meal",
+      "value": "Repas complet (manger ici)"
+    },
+    {
+      "key": "shop.first_aid",
+      "value": "Premiers soins"
+    },
+    {
+      "key": "shop.work",
+      "value": "Demander du travail (livraison, 10-20 $)"
+    },
+    {
+      "key": "shop.work_busy",
+      "value": "Tu as déjà une livraison"
+    },
+    {
+      "key": "shop.close",
+      "value": "Appuie sur 1-5 pour choisir. E ou Échap pour fermer."
+    },
+    {
+      "key": "obj.job_delivery",
+      "value": "Livre le colis au vendeur"
+    },
+    {
+      "key": "msg.job_taken",
+      "value": "Livraison : {0} si tu arrives en moins de {1} secondes."
+    },
+    {
+      "key": "msg.job_busy",
+      "value": "Termine d'abord ta livraison."
+    },
+    {
+      "key": "msg.job_none",
+      "value": "Pas de travail pour le moment."
+    },
+    {
+      "key": "msg.job_failed",
+      "value": "La livraison a échoué."
+    },
+    {
+      "key": "job.paid",
+      "value": "livraison payée"
+    },
+    {
+      "key": "job.paid_late",
+      "value": "livraison en retard, moins payée"
+    },
+    {
+      "key": "job.mission",
+      "value": "récompense de mission"
+    },
+    {
+      "key": "msg.robbed_cash",
+      "value": "Ils t'ont pris {0}."
+    },
+    {
+      "key": "bark.call.both",
+      "value": "Omari ! Jeanbeck ! Aidez-moi !"
+    },
+    {
+      "key": "bark.call.omari",
+      "value": "Omari ! Au secours !"
+    },
+    {
+      "key": "bark.call.jeanbeck",
+      "value": "Jeanbeck ! Par ici !"
+    },
+    {
+      "key": "msg.call_coming",
+      "value": "Omari et Jeanbeck arrivent."
+    },
+    {
+      "key": "msg.call_wait",
+      "value": "Tu viens de les appeler. Attends {0} s."
+    },
+    {
+      "key": "msg.call_nobody",
+      "value": "Personne ne peut venir."
+    },
+    {
+      "key": "msg.call_leave",
+      "value": "Omari et Jeanbeck rentrent à la maison."
+    },
+    {
+      "key": "interact.enter_house",
+      "value": "Entrer dans la maison"
+    },
+    {
+      "key": "interact.leave_house",
+      "value": "Sortir de la maison"
+    },
+    {
+      "key": "bark.home.out.1",
+      "value": "Hé ! Sors de ma maison !"
+    },
+    {
+      "key": "bark.home.out.2",
+      "value": "Voleur ! Dehors, tout de suite !"
+    },
+    {
+      "key": "bark.home.out.3",
+      "value": "Qui t'a laissé entrer ?! Dehors !"
+    },
+    {
+      "key": "bark.home.scared.1",
+      "value": "S'il te plaît, ne nous fais pas de mal !"
+    },
+    {
+      "key": "bark.home.scared.2",
+      "value": "Prends ce que tu veux et pars !"
+    },
+    {
+      "key": "bark.home.scared.3",
+      "value": "Qui es-tu ? Qu'est-ce que tu veux ?"
+    },
+    {
+      "key": "bark.quarrel.a.1",
+      "value": "Tu me dois encore de l'argent !"
+    },
+    {
+      "key": "bark.quarrel.a.2",
+      "value": "Tu parlais de ma femme ?"
+    },
+    {
+      "key": "bark.quarrel.a.3",
+      "value": "C'était ma place au marché !"
+    },
+    {
+      "key": "bark.quarrel.b.1",
+      "value": "Moi ? Tu mens !"
+    },
+    {
+      "key": "bark.quarrel.b.2",
+      "value": "Va-t'en, ivrogne !"
+    },
+    {
+      "key": "bark.quarrel.b.3",
+      "value": "Répète ça, si tu oses !"
+    },
+    {
+      "key": "bark.quarrel.fight.1",
+      "value": "Ça suffit !"
+    },
+    {
+      "key": "bark.quarrel.fight.2",
+      "value": "Tu l'as cherché !"
+    },
+    {
+      "key": "bark.quarrel.fight.3",
+      "value": "Viens ici !"
+    },
+    {
+      "key": "bark.quarrel.calm.1",
+      "value": "Laisse tomber. Ça ne vaut pas la peine."
+    },
+    {
+      "key": "bark.quarrel.calm.2",
+      "value": "D'accord, d'accord... demain."
+    },
+    {
+      "key": "bark.quarrel.calm.3",
+      "value": "Pfff. Laisse-moi tranquille."
+    },
+    {
+      "key": "pause.resume",
+      "value": "Reprendre"
+    },
+    {
+      "key": "pause.save",
+      "value": "Sauvegarder"
+    },
+    {
+      "key": "pause.load",
+      "value": "Charger la sauvegarde"
+    },
+    {
+      "key": "pause.settings",
+      "value": "Paramètres"
+    },
+    {
+      "key": "pause.quit",
+      "value": "Quitter"
+    },
+    {
+      "key": "set.tab.graphics",
+      "value": "Graphismes"
+    },
+    {
+      "key": "set.tab.audio",
+      "value": "Son"
+    },
+    {
+      "key": "set.tab.controls",
+      "value": "Commandes"
+    },
+    {
+      "key": "set.tab.game",
+      "value": "Jeu"
+    },
+    {
+      "key": "set.back",
+      "value": "Retour"
+    },
+    {
+      "key": "set.reset",
+      "value": "Tout remettre par défaut"
+    },
+    {
+      "key": "set.hint",
+      "value": "Flèches ou croix pour changer. Échap / B pour revenir. Les changements sont enregistrés."
+    },
+    {
+      "key": "set.keys",
+      "value": "Action"
+    },
+    {
+      "key": "set.fixed_keys",
+      "value": "Fixes : 1-5 armes, H ranger, R recharger, G jeter, B appeler Omari et Jeanbeck, Q esquiver, Z coup de pied, J objectif"
+    },
+    {
+      "key": "set.press_key",
+      "value": "Appuie sur une touche..."
+    },
+    {
+      "key": "set.on",
+      "value": "Oui"
+    },
+    {
+      "key": "set.off",
+      "value": "Non"
+    },
+    {
+      "key": "set.low",
+      "value": "Bas"
+    },
+    {
+      "key": "set.medium",
+      "value": "Moyen"
+    },
+    {
+      "key": "set.high",
+      "value": "Élevé"
+    },
+    {
+      "key": "set.windowed",
+      "value": "Fenêtre"
+    },
+    {
+      "key": "set.borderless",
+      "value": "Sans bordure"
+    },
+    {
+      "key": "set.fullscreen",
+      "value": "Plein écran"
+    },
+    {
+      "key": "set.unlimited",
+      "value": "Illimité"
+    },
+    {
+      "key": "set.few",
+      "value": "Peu"
+    },
+    {
+      "key": "set.normal",
+      "value": "Normal"
+    },
+    {
+      "key": "set.many",
+      "value": "Beaucoup"
+    },
+    {
+      "key": "set.auto",
+      "value": "Automatique"
+    },
+    {
+      "key": "set.keyboard",
+      "value": "Clavier et souris"
+    },
+    {
+      "key": "set.controller",
+      "value": "Manette"
+    },
+    {
+      "key": "set.first_person",
+      "value": "Première personne"
+    },
+    {
+      "key": "set.third_person",
+      "value": "Troisième personne"
+    },
+    {
+      "key": "set.easy",
+      "value": "Facile"
+    },
+    {
+      "key": "set.hard",
+      "value": "Difficile"
+    },
+    {
+      "key": "set.never",
+      "value": "Jamais"
+    },
+    {
+      "key": "set.rare",
+      "value": "Rare"
+    },
+    {
+      "key": "set.often",
+      "value": "Souvent"
+    },
+    {
+      "key": "set.quality",
+      "value": "Qualité"
+    },
+    {
+      "key": "set.resolution",
+      "value": "Résolution"
+    },
+    {
+      "key": "set.fullscreen_mode",
+      "value": "Affichage"
+    },
+    {
+      "key": "set.vsync",
+      "value": "Synchro verticale"
+    },
+    {
+      "key": "set.fps",
+      "value": "Limite d'images"
+    },
+    {
+      "key": "set.render_scale",
+      "value": "Échelle de rendu"
+    },
+    {
+      "key": "set.shadows",
+      "value": "Ombres"
+    },
+    {
+      "key": "set.antialiasing",
+      "value": "Anticrénelage"
+    },
+    {
+      "key": "set.postfx",
+      "value": "Post-traitement"
+    },
+    {
+      "key": "set.view_distance",
+      "value": "Distance de vue"
+    },
+    {
+      "key": "set.grass",
+      "value": "Herbe"
+    },
+    {
+      "key": "set.people",
+      "value": "Gens en ville"
+    },
+    {
+      "key": "set.fov",
+      "value": "Champ de vision"
+    },
+    {
+      "key": "set.master",
+      "value": "Volume général"
+    },
+    {
+      "key": "set.effects",
+      "value": "Effets"
+    },
+    {
+      "key": "set.voices",
+      "value": "Voix"
+    },
+    {
+      "key": "set.ambience",
+      "value": "Ambiance"
+    },
+    {
+      "key": "set.device",
+      "value": "Jouer avec"
+    },
+    {
+      "key": "set.mouse_sens",
+      "value": "Sensibilité souris"
+    },
+    {
+      "key": "set.pad_sens",
+      "value": "Vitesse de visée manette"
+    },
+    {
+      "key": "set.invert_y",
+      "value": "Inverser haut/bas"
+    },
+    {
+      "key": "set.vibration",
+      "value": "Vibrations manette"
+    },
+    {
+      "key": "set.camera",
+      "value": "Caméra"
+    },
+    {
+      "key": "set.language",
+      "value": "Langue"
+    },
+    {
+      "key": "set.difficulty",
+      "value": "Difficulté"
+    },
+    {
+      "key": "set.bandits",
+      "value": "Bandits la nuit"
+    },
+    {
+      "key": "set.quarrels",
+      "value": "Disputes de rue"
+    },
+    {
+      "key": "set.detection_bar",
+      "value": "Barre de détection"
+    },
+    {
+      "key": "set.hud",
+      "value": "Interface"
+    },
+    {
+      "key": "bind.jump",
+      "value": "Sauter"
+    },
+    {
+      "key": "bind.sprint",
+      "value": "Courir"
+    },
+    {
+      "key": "bind.crouch",
+      "value": "S'accroupir"
+    },
+    {
+      "key": "bind.interact",
+      "value": "Utiliser / parler"
+    },
+    {
+      "key": "bind.view",
+      "value": "Changer de caméra"
+    },
+    {
+      "key": "bind.flashlight",
+      "value": "Lampe"
+    },
+    {
+      "key": "bind.inventory",
+      "value": "Inventaire"
+    },
+    {
+      "key": "bind.map",
+      "value": "Carte"
+    },
+    {
+      "key": "npc.soldier",
+      "value": "Soldat Katanyama"
+    },
+    {
+      "key": "coldopen.place",
+      "value": "SAKE, NORD-KIVU   02:47"
+    },
+    {
+      "key": "coldopen.earlier",
+      "value": "8 HEURES PLUS TÔT"
+    },
+    {
+      "key": "interact.give_up",
+      "value": "Se rendre (partir avec eux)"
+    },
+    {
+      "key": "msg.katanyama_arrest",
+      "value": "Les Katanyama te veulent dans leur armée. Rends-toi (E)... ou fuis."
+    },
+    {
+      "key": "capture.title",
+      "value": "Pris par les Katanyama"
+    },
+    {
+      "key": "capture.body",
+      "value": "Ils t'ont mis une arme dans les mains et t'ont emmené, comme tant d'autres.\nRetour à ta dernière sauvegarde."
+    },
+    {
+      "key": "bark.katanyama.arrest.1",
+      "value": "Toi ! Arrête ! À genoux !"
+    },
+    {
+      "key": "bark.katanyama.arrest.2",
+      "value": "Jeune homme ! Tu viens avec nous. Maintenant !"
+    },
+    {
+      "key": "bark.katanyama.arrest.3",
+      "value": "Ne bouge pas ! Tu vas te battre pour nous !"
+    },
+    {
+      "key": "bark.katanyama.conscript.1",
+      "value": "Toi ! Tu viens avec nous. Tu vas combattre pour les Katanyama."
+    },
+    {
+      "key": "bark.katanyama.conscript.2",
+      "value": "De bons bras... bien. Marche. Tu es soldat maintenant."
+    },
+    {
+      "key": "bark.katanyama.conscript.3",
+      "value": "Les mains en l'air. Tu nous rejoins, ou tu meurs ici."
+    },
+    {
+      "key": "bark.civ.comply.1",
+      "value": "D'accord... d'accord, ne tirez pas."
+    },
+    {
+      "key": "bark.civ.comply.2",
+      "value": "S'il vous plaît... ma mère... d'accord, je viens."
+    },
+    {
+      "key": "bark.civ.comply.3",
+      "value": "Ne tirez pas, je viens !"
+    },
+    {
+      "key": "bark.civ.refuse.1",
+      "value": "Jamais ! Je ne me battrai pas pour vous !"
+    },
+    {
+      "key": "bark.civ.refuse.2",
+      "value": "Non ! Lâchez-moi !"
+    },
+    {
+      "key": "bark.civ.refuse.3",
+      "value": "Plutôt mourir !"
+    },
+    {
+      "key": "montage.goma",
+      "value": "Goma au loin..."
+    },
+    {
+      "key": "montage.road",
+      "value": "La route de Goma..."
+    },
+    {
+      "key": "montage.obstacles",
+      "value": "Des obstacles sur le chemin..."
+    },
+    {
+      "key": "montage.forest",
+      "value": "À travers la forêt..."
+    },
+    {
+      "key": "montage.leave",
+      "value": "Quitter Sake..."
+    },
+    {
+      "key": "montage.hours",
+      "value": "8 HEURES"
+    },
+    {
+      "key": "montage.earlier",
+      "value": "PLUS TÔT..."
+    },
+    {
+      "key": "montage.day",
+      "value": "JOUR"
+    },
+    {
+      "key": "set.ao",
+      "value": "Occlusion ambiante"
+    },
+    {
+      "key": "interact.car",
+      "value": "Conduire"
+    },
+    {
+      "key": "hint.car",
+      "value": "W/S accélérer et freiner, A/D tourner, Espace frein à main, H klaxon, E sortir"
+    },
+    {
+      "key": "hint.car_slow",
+      "value": "Ralentis pour sortir"
+    },
+    {
+      "key": "obj.reach_family",
+      "value": "Rejoins la maison familiale sans être vu"
+    },
+    {
+      "key": "obj.leave_sake",
+      "value": "Trouve un moyen de sortir de Sake"
+    },
+    {
+      "key": "hint.sleep",
+      "value": "Dormir"
+    },
+    {
+      "key": "night.later",
+      "value": "4 HEURES PLUS TARD"
+    },
+    {
+      "key": "night.time",
+      "value": "02:00"
+    },
+    {
+      "key": "act1.end",
+      "value": "FIN DE L'ACTE I"
+    },
+    {
+      "key": "sign.goma",
+      "value": "GOMA 23 km"
+    },
+    {
+      "key": "hint.sleep_early",
+      "value": "Trop tôt pour dormir : on se couche à partir de 21h"
+    },
+    {
+      "key": "npc.habitant",
+      "value": "Habitant"
+    },
+    {
+      "key": "night.failed",
+      "value": "MISSION ÉCHOUÉE"
+    },
+    {
+      "key": "night.late",
+      "value": "Trop tard : ils ont atteint ta famille avant toi."
+    },
+    {
+      "key": "night.killed",
+      "value": "TUÉ"
+    },
+    {
+      "key": "house.bed",
+      "value": "Lit"
+    },
+    {
+      "key": "house.radio",
+      "value": "Radio"
+    },
+    {
+      "key": "house.table",
+      "value": "Table"
+    },
+    {
+      "key": "house.chair",
+      "value": "Chaise"
+    },
+    {
+      "key": "house.switch",
+      "value": "Interrupteur"
+    },
+    {
+      "key": "house.water",
+      "value": "Eau (bidons)"
+    },
+    {
+      "key": "house.crate",
+      "value": "Caisse"
+    },
+    {
+      "key": "night.present",
+      "value": "RETOUR AU PRÉSENT"
+    },
+    {
+      "key": "hint.letter",
+      "value": "[E]  Poser la lettre"
+    },
+    {
+      "key": "letter.body",
+      "value": "Lwano,\n\nNous n'avons pas pu t'attendre. Les Katanyama sont venus à la maison cette nuit et ont pris Omari. Nous avons essayé de les arrêter, mais ils étaient trop nombreux. Nous ne savons pas où ils l'ont emmené. Nous ne savons pas quoi faire.\n\nNous sommes tous partis pour Goma. Trouve un moyen de sortir de Sake et rejoins-nous là-bas.\n\nPardonne-nous de t'avoir laissé derrière. Nous t'aimons.\n\nPapa et Maman"
+    },
+    {
+      "key": "obj.take_car",
+      "value": "Prends la voiture abandonnée"
+    },
+    {
+      "key": "obj.drive_goma",
+      "value": "Roule jusqu'à Goma"
+    },
+    {
+      "key": "road.title",
+      "value": "LA ROUTE DE GOMA"
+    },
+    {
+      "key": "road.time",
+      "value": "03:10"
+    },
+    {
+      "key": "goma.title",
+      "value": "GOMA"
+    },
+    {
+      "key": "goma.morning",
+      "value": "Le lendemain matin"
+    },
+    {
+      "key": "intro.letter",
+      "value": "Nord-Kivu, est du Congo.\n\nDepuis trente ans, les collines autour du lac Kivu ne connaissent pas de vraie paix. Les groupes armés passent. Les gens restent, et ce sont eux qui paient.\n\nÀ Sake, petite ville sur la route de Goma, Lwano vit seul, à quelques rues de sa famille.\n\nCette nuit, les Katanyama sont entrés dans la ville. Ils prennent des gens.\n\nLwano doit rejoindre sa famille avant eux."
+    },
+    {
+      "key": "night.place",
+      "value": "SAKE, NORD-KIVU"
+    },
+    {
+      "key": "hint.continue",
+      "value": "[E]  Continuer"
+    },
+    {
+      "key": "obj.read_letter",
+      "value": "Lis la lettre sur la table"
+    },
+    {
+      "key": "interact.letter",
+      "value": "Lire la lettre"
+    },
+    {
+      "key": "hint.read_letter",
+      "value": "[E]  Lire la lettre"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "act1_jeanbeck_night",
+  "lines": [
+    {
+      "speaker": "jeanbeck",
+      "en": "Lwano! Come, quickly! We can't do anything for him now.",
+      "fr": "Lwano ! Viens, vite ! On ne peut rien faire pour lui maintenant."
+    },
+    {
+      "speaker": "lwano",
+      "en": "Omari...",
+      "fr": "Omari..."
+    },
+    {
+      "speaker": "jeanbeck",
+      "en": "If we stay, they take us too. The Goma road, past the church. Go!",
+      "fr": "Si on reste, ils nous prennent aussi. La route de Goma, après l'église. Allez !",
+      "run": "event:parents_flee;event:jeanbeck_follow;event:conscript_fast;objective:leave_sake@Exit_Goma"
+    }
+  ]
+}

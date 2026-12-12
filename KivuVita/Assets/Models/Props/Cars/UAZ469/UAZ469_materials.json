@@ -1,0 +1,299 @@
+{
+ "materials": {
+  "Blackback": {
+   "image": null,
+   "color": [
+    0.05215010046958923,
+    0.05215010046958923,
+    0.05215010046958923,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.699999988079071,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "Chrome": {
+   "image": null,
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.8999999761581421,
+   "rough": 0.10000000149011612,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "Interior": {
+   "image": null,
+   "color": [
+    0.05215010046958923,
+    0.05215010046958923,
+    0.05215010046958923,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.10000000149011612,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "Interior_2": {
+   "image": null,
+   "color": [
+    0.4425849914550781,
+    0.4425849914550781,
+    0.4425849914550781,
+    1.0
+   ],
+   "metal": 0.10000000149011612,
+   "rough": 0.20000000298023224,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "Interior_3": {
+   "image": null,
+   "color": [
+    0.16504600644111633,
+    0.04648460075259209,
+    0.008445479907095432,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.4000000059604645,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "Interior_4": {
+   "image": "Interior_4_baseColor_jpg.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "Light": {
+   "image": "Light_baseColor_jpg.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.10000000149011612,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "material": {
+   "image": null,
+   "color": [
+    0.257305771112442,
+    0.257305771112442,
+    0.257305771112442,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.25447696447372437,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "Mirror": {
+   "image": null,
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.0,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "Number": {
+   "image": "Number_baseColor_jpg.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "Pain_bump": {
+   "image": "Pain_bump_baseColor_jpg.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "Paint_body": {
+   "image": "Paint_body_baseColor_jpg.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": "Paint_body_normal_jpg.png"
+  },
+  "Paint_body_001": {
+   "image": null,
+   "color": [
+    0.2886959910392761,
+    0.30189698934555054,
+    0.35045599937438965,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "Paint_body_2": {
+   "image": null,
+   "color": [
+    0.012606499716639519,
+    0.015011399984359741,
+    0.013630599714815617,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": "Paint_body_2_normal_jpg.png"
+  },
+  "Plastic": {
+   "image": null,
+   "color": [
+    0.05744069814682007,
+    0.05744069814682007,
+    0.05744069814682007,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.30000001192092896,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "Radiator": {
+   "image": "Radiator_baseColor_jpg.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.699999988079071,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "Roof": {
+   "image": "Roof_baseColor_jpg.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": "Roof_normal_jpg.png"
+  },
+  "Tire": {
+   "image": null,
+   "color": [
+    0.02474600076675415,
+    0.02474600076675415,
+    0.02474600076675415,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "Windows": {
+   "image": null,
+   "color": [
+    0.42558300495147705,
+    0.5343610048294067,
+    0.8000069856643677,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.004999999888241291,
+   "alpha": 1.0,
+   "transmission": 0.75,
+   "emit": 1.0,
+   "normal": null
+  }
+ },
+ "cars": [
+  {
+   "file": "UAZ469.fbx",
+   "tris": 190501,
+   "ratio": 0.472
+  }
+ ],
+ "log": [
+  "removed flat/shadow: Object_17"
+ ]
+}

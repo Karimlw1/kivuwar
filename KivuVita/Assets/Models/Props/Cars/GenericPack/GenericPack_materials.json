@@ -1,0 +1,649 @@
+{
+ "materials": {
+  "Body": {
+   "image": "CompactBlue.png",
+   "color": [
+    0.5879999995231628,
+    0.5879999995231628,
+    0.5879999995231628,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Body.001": {
+   "image": "CoupeGreen.png",
+   "color": [
+    0.5879999995231628,
+    0.5879999995231628,
+    0.5879999995231628,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Body.002": {
+   "image": "HatchbackBlue.png",
+   "color": [
+    0.5879999995231628,
+    0.5879999995231628,
+    0.5879999995231628,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Body.003": {
+   "image": "MinivanRed.png",
+   "color": [
+    0.5879999995231628,
+    0.5879999995231628,
+    0.5879999995231628,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Body.004": {
+   "image": "OffroadBlue.png",
+   "color": [
+    0.5879999995231628,
+    0.5879999995231628,
+    0.5879999995231628,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Body.005": {
+   "image": "PickupGreen.png",
+   "color": [
+    0.5879999995231628,
+    0.5879999995231628,
+    0.5879999995231628,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Body.006": {
+   "image": "SedanBlue.png",
+   "color": [
+    0.5879999995231628,
+    0.5879999995231628,
+    0.5879999995231628,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Body.007": {
+   "image": "SportRed.png",
+   "color": [
+    0.5879999995231628,
+    0.5879999995231628,
+    0.5879999995231628,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Body.008": {
+   "image": "SUVWhite.png",
+   "color": [
+    0.5879999995231628,
+    0.5879999995231628,
+    0.5879999995231628,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Body.009": {
+   "image": "WagonGrey.png",
+   "color": [
+    0.5879999995231628,
+    0.5879999995231628,
+    0.5879999995231628,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Glass": {
+   "image": null,
+   "color": [
+    0.10588236153125763,
+    0.10588236153125763,
+    0.10588236153125763,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 0.5999999642372131,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Glass.001": {
+   "image": null,
+   "color": [
+    0.10588236153125763,
+    0.10588236153125763,
+    0.10588236153125763,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 0.5999999642372131,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Glass.002": {
+   "image": null,
+   "color": [
+    0.10588236153125763,
+    0.10588236153125763,
+    0.10588236153125763,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 0.5999999642372131,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Glass.003": {
+   "image": null,
+   "color": [
+    0.10588236153125763,
+    0.10588236153125763,
+    0.10588236153125763,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 0.5999999642372131,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Glass.004": {
+   "image": null,
+   "color": [
+    0.10588236153125763,
+    0.10588236153125763,
+    0.10588236153125763,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 0.5999999642372131,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Glass.005": {
+   "image": null,
+   "color": [
+    0.10588236153125763,
+    0.10588236153125763,
+    0.10588236153125763,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 0.5999999642372131,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Glass.006": {
+   "image": null,
+   "color": [
+    0.10588236153125763,
+    0.10588236153125763,
+    0.10588236153125763,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 0.5999999642372131,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Glass.007": {
+   "image": null,
+   "color": [
+    0.10588236153125763,
+    0.10588236153125763,
+    0.10588236153125763,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 0.5999999642372131,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Glass.008": {
+   "image": null,
+   "color": [
+    0.10588236153125763,
+    0.10588236153125763,
+    0.10588236153125763,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 0.5999999642372131,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Glass.009": {
+   "image": null,
+   "color": [
+    0.10588236153125763,
+    0.10588236153125763,
+    0.10588236153125763,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 0.5999999642372131,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Optics": {
+   "image": "lights.jpg",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Optics.001": {
+   "image": "lights.jpg",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Optics.002": {
+   "image": "lights.jpg",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Optics.003": {
+   "image": "lights.jpg",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Optics.004": {
+   "image": "lights.jpg",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Optics.005": {
+   "image": "lights.jpg",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Optics.006": {
+   "image": "lights.jpg",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Optics.007": {
+   "image": "lights.jpg",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Optics.008": {
+   "image": "lights.jpg",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Optics.009": {
+   "image": "lights.jpg",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Wheek": {
+   "image": "wheel_B_Diffuse.png",
+   "color": [
+    0.5879999995231628,
+    0.5879999995231628,
+    0.5879999995231628,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Wheel": {
+   "image": "wheel_C_Diffuse.png",
+   "color": [
+    0.5879999995231628,
+    0.5879999995231628,
+    0.5879999995231628,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Wheel.001": {
+   "image": "wheel_F_Diffuse.png",
+   "color": [
+    0.5879999995231628,
+    0.5879999995231628,
+    0.5879999995231628,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Wheel.002": {
+   "image": "wheel_D_Diffuse.png",
+   "color": [
+    0.5879999995231628,
+    0.5879999995231628,
+    0.5879999995231628,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Wheel.003": {
+   "image": "wheel_F_Diffuse.png",
+   "color": [
+    0.5879999995231628,
+    0.5879999995231628,
+    0.5879999995231628,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Wheel.004": {
+   "image": "wheel_E_Diffuse.png",
+   "color": [
+    0.5879999995231628,
+    0.5879999995231628,
+    0.5879999995231628,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Wheel.005": {
+   "image": "Wheel_A_Diffuse.png",
+   "color": [
+    0.5879999995231628,
+    0.5879999995231628,
+    0.5879999995231628,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Wheel.006": {
+   "image": "wheel_H_Diffuse.png",
+   "color": [
+    0.5879999995231628,
+    0.5879999995231628,
+    0.5879999995231628,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Wheel.007": {
+   "image": "wheel_E_Diffuse.png",
+   "color": [
+    0.5879999995231628,
+    0.5879999995231628,
+    0.5879999995231628,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Wheel.008": {
+   "image": "Wheel_A_Diffuse.png",
+   "color": [
+    0.5879999995231628,
+    0.5879999995231628,
+    0.5879999995231628,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.858578622341156,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  }
+ },
+ "cars": [
+  {
+   "file": "GenericPack_SUVBody.fbx",
+   "tris": 5614,
+   "ratio": 1.0
+  },
+  {
+   "file": "GenericPack_CompactBody.fbx",
+   "tris": 5101,
+   "ratio": 1.0
+  },
+  {
+   "file": "GenericPack_minivanbody.fbx",
+   "tris": 4993,
+   "ratio": 1.0
+  },
+  {
+   "file": "GenericPack_SedanBody.fbx",
+   "tris": 4754,
+   "ratio": 1.0
+  },
+  {
+   "file": "GenericPack_WagonBody.fbx",
+   "tris": 4614,
+   "ratio": 1.0
+  },
+  {
+   "file": "GenericPack_PickupBody.fbx",
+   "tris": 4582,
+   "ratio": 1.0
+  },
+  {
+   "file": "GenericPack_HatchbackBody.fbx",
+   "tris": 4540,
+   "ratio": 1.0
+  },
+  {
+   "file": "GenericPack_OffroadBody.fbx",
+   "tris": 4334,
+   "ratio": 1.0
+  }
+ ],
+ "log": [
+  "removed flat/shadow: Cylinder001"
+ ]
+}

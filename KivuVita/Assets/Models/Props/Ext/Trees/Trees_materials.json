@@ -1,0 +1,284 @@
+{
+ "materials": {
+  "bark_beech": {
+   "image": "bark_beech_baseColor.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.949999988079071,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "cutout": 0,
+   "normal": "bark_beech_normal.png"
+  },
+  "bark_birch": {
+   "image": "bark_birch_baseColor.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.949999988079071,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "cutout": 0,
+   "normal": "bark_birch_normal.png"
+  },
+  "bark_cedar": {
+   "image": "bark_cedar_baseColor.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.949999988079071,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "cutout": 0,
+   "normal": "bark_cedar_normal.png"
+  },
+  "bark_furrowed": {
+   "image": "bark_furrowed_baseColor.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.949999988079071,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "cutout": 0,
+   "normal": "bark_furrowed_normal.png"
+  },
+  "bark_pine": {
+   "image": "bark_pine_baseColor.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.949999988079071,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "cutout": 0,
+   "normal": null
+  },
+  "bark_plane": {
+   "image": "bark_plane_baseColor.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.949999988079071,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "cutout": 0,
+   "normal": "bark_plane_normal.png"
+  },
+  "bark_smooth": {
+   "image": "bark_smooth_baseColor.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.949999988079071,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "cutout": 0,
+   "normal": "bark_smooth_normal.png"
+  },
+  "bark_willow": {
+   "image": "bark_willow_baseColor.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.949999988079071,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "cutout": 0,
+   "normal": "bark_willow_normal.png"
+  },
+  "leaves_juniper": {
+   "image": "leaves_juniper_baseColor_cutoff128.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.800000011920929,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "cutout": 1,
+   "normal": null
+  },
+  "leaves_lobed": {
+   "image": "leaves_lobed_baseColor_cutoff128.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.800000011920929,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "cutout": 1,
+   "normal": null
+  },
+  "leaves_narrow": {
+   "image": "leaves_narrow_baseColor_cutoff128.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.800000011920929,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "cutout": 1,
+   "normal": null
+  },
+  "leaves_ovate": {
+   "image": "leaves_ovate_baseColor_cutoff128.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.800000011920929,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "cutout": 1,
+   "normal": null
+  },
+  "leaves_palmate": {
+   "image": "leaves_palmate_baseColor_cutoff128.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.800000011920929,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "cutout": 1,
+   "normal": null
+  },
+  "leaves_round": {
+   "image": "leaves_round_baseColor_cutoff128.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.800000011920929,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "cutout": 1,
+   "normal": null
+  },
+  "leaves_small": {
+   "image": "leaves_small_baseColor_cutoff128.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.800000011920929,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "cutout": 1,
+   "normal": null
+  },
+  "needles": {
+   "image": "needles_baseColor_cutoff102.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.75,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "cutout": 1,
+   "normal": null
+  },
+  "needles_short": {
+   "image": "needles_short_baseColor_cutoff102.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.75,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "cutout": 1,
+   "normal": null
+  }
+ },
+ "props": [
+  {
+   "file": "Trees_Meshes.fbx",
+   "tris": 412062,
+   "ratio": 0.012
+  }
+ ],
+ "log": []
+}

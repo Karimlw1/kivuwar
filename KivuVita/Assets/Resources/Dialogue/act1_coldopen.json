@@ -1,0 +1,14 @@
+{
+  "id": "act1_coldopen",
+  "bark": true,
+  "lines": [
+    { "speaker": "jeanbeck", "en": "Run, Lwano! Don't look back!", "fr": "Cours, Lwano ! Ne te retourne pas !" },
+    { "speaker": "soldier", "en": "Stop! Stop or we shoot!", "fr": "Arrêtez ! Arrêtez ou on tire !" },
+    { "speaker": "lwano", "en": "Jeanbeck... where do we go?!", "fr": "Jeanbeck... on va où ?!" },
+    { "speaker": "jeanbeck", "en": "The bananas! Get down, get down!", "fr": "Les bananiers ! Baisse-toi, baisse-toi !" },
+    { "speaker": "soldier", "en": "They went this way. Find them!", "fr": "Ils sont passés par là. Trouvez-les !" },
+    { "speaker": "jeanbeck", "en": "Don't move... don't even breathe.", "fr": "Ne bouge pas... ne respire même pas." },
+    { "speaker": "soldier", "en": "Nothing here. Move! The others are at the road.", "fr": "Rien ici. On bouge ! Les autres sont à la route." },
+    { "speaker": "lwano", "en": "Omari... I'll bring you back. I swear it.", "fr": "Omari... je te ramènerai. Je le jure." }
+  ]
+}

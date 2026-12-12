@@ -1,0 +1,727 @@
+{
+ "materials": {
+  "Airbag Tag [a7efe327]": {
+   "image": "TBT61S_0000_d.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 1.0,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Airbags [e1855a52]": {
+   "image": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 1.0,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Amarillo Kurkuma [m07e6nso]": {
+   "image": null,
+   "color": [
+    0.7921568751335144,
+    0.5176470875740051,
+    0.03921568766236305,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.44999998807907104,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Ambilight ID Buzz MY23 [67qpc5tg]": {
+   "image": "IDBuzz_MY23_Ambilight_tiny.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Blanco Puro [5eb911011f1d8000160fbc36]": {
+   "image": null,
+   "color": [
+    0.9333333373069763,
+    0.9333333373069763,
+    0.9333333373069763,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.0,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Brake Rotor [e487b460]": {
+   "image": null,
+   "color": [
+    0.8117647171020508,
+    0.8117647171020508,
+    0.8117647171020508,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Brushed Metal [5eb911771f1d8000160fbc46]": {
+   "image": null,
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.8600000143051147,
+   "rough": 0.30000001192092896,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Chrome Lines [a4448bef:88pavbr1]": {
+   "image": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.30000001192092896,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "LineReflector_N.png"
+  },
+  "Chrome Lines [a4448bef]": {
+   "image": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.30000001192092896,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "LineReflector_N.png"
+  },
+  "Chrome Lines Red [5vwtqdzc:88pavbr1]": {
+   "image": null,
+   "color": [
+    0.5098039507865906,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.30000001192092896,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "LineReflector_N.png"
+  },
+  "Display ID.4 Center [55e14a89]": {
+   "image": "ID4_Display_2.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.30000001192092896,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 4.0,
+   "normal": null
+  },
+  "Display ID.4 Controls [6d4d815b]": {
+   "image": "ID4_Display_1.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.30000001192092896,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 4.0,
+   "normal": null
+  },
+  "Fabric TPD2ZA Yellow [uktp6khb]": {
+   "image": null,
+   "color": [
+    0.6078431606292725,
+    0.43529412150382996,
+    0.0470588244497776,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 1.0,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "TPD2ZA_n.png"
+  },
+  "Fabric TPDKR9 White [t1njhpdn]": {
+   "image": null,
+   "color": [
+    0.6627451181411743,
+    0.6627451181411743,
+    0.6627451181411743,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 1.0,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "TPDKR9_n.png"
+  },
+  "Glass Clear HDR [1684b13c]": {
+   "image": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.03999999910593033,
+   "alpha": 0.07999999821186066,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Glow DRL [5eba9a6d1f1d8000160fbc98]": {
+   "image": null,
+   "color": [
+    0.6941176652908325,
+    0.8509804010391235,
+    1.0,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 16.0,
+   "normal": null
+  },
+  "Glow Main Cold [c2802fc5]": {
+   "image": null,
+   "color": [
+    0.5490196347236633,
+    0.6235294342041016,
+    1.0,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 50.0,
+   "normal": null
+  },
+  "Glow Plate Lights [7965987f]": {
+   "image": null,
+   "color": [
+    0.5843137502670288,
+    0.6549019813537598,
+    1.0,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 50.0,
+   "normal": null
+  },
+  "Glow Red Darker [kbvi9n5s]": {
+   "image": null,
+   "color": [
+    0.32156863808631897,
+    0.003921568859368563,
+    0.0,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 12.86274528503418,
+   "normal": null
+  },
+  "Int Carpet Bottom [d483233d]": {
+   "image": "TFD07N_d.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 1.0,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Int Carpet Storage [7d593573]": {
+   "image": "TFBCA9_d.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 1.0,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Int Roofliner [8e4eb6ea]": {
+   "image": "THARM5_d2.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.75,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "THARM5_n.png"
+  },
+  "Int Seatbelt [302aaa32]": {
+   "image": "TGB041_d.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "TGB041_n.png"
+  },
+  "Int Sun Visor [47f1fdef]": {
+   "image": null,
+   "color": [
+    1.0,
+    0.9882352948188782,
+    0.9686274528503418,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.75,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "FKLSX4_n.png"
+  },
+  "Leather Rough Black [nukgaghb]": {
+   "image": null,
+   "color": [
+    0.03529411926865578,
+    0.03529411926865578,
+    0.03529411926865578,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "BPE6C3_n.png"
+  },
+  "Leather Smooth Perforated Grey [dfb7891d]": {
+   "image": "YVA7H2_d.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.4000000059604645,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "YVA7H2_n.png"
+  },
+  "Leather Smooth Red [xn9kebdh]": {
+   "image": null,
+   "color": [
+    0.5607843399047852,
+    0.03529411926865578,
+    0.03529411926865578,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.30000001192092896,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "BPE6C3_n.png"
+  },
+  "Leather Smooth White [4862ca88]": {
+   "image": null,
+   "color": [
+    0.5529412031173706,
+    0.5372549295425415,
+    0.5058823823928833,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.30000001192092896,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "BPE6C3_n.png"
+  },
+  "Material Atlas [6e44401f:88pavbr1]": {
+   "image": "MaterialAtlas_C.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Material Atlas [6e44401f]": {
+   "image": "MaterialAtlas_C.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Material Atlas [6e44401f].001": {
+   "image": "MaterialAtlas_C.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Negro Profundo [5eb9112a1f1d8000160fbc40]": {
+   "image": null,
+   "color": [
+    0.0117647061124444,
+    0.0117647061124444,
+    0.0117647061124444,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.30000001192092896,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Plastic Rough Grey [a7aa804d]": {
+   "image": null,
+   "color": [
+    0.658823549747467,
+    0.658823549747467,
+    0.6392157077789307,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.4000000059604645,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Plastic Rough Yellow [x0d5o0rb]": {
+   "image": null,
+   "color": [
+    0.6509804129600525,
+    0.4588235318660736,
+    0.03529411926865578,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.4000000059604645,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Reflector Red [043760da]": {
+   "image": null,
+   "color": [
+    0.5098039507865906,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.44999998807907104,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "Reflector_N.png"
+  },
+  "Reflector White [107dfbaa:88pavbr1]": {
+   "image": null,
+   "color": [
+    0.7803921699523926,
+    0.7803921699523926,
+    0.7803921699523926,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.44999998807907104,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "Reflector_N.png"
+  },
+  "Speaker Black A [7f53ec8e]": {
+   "image": "Sound_B_d.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.30000001192092896,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "Sound_n.png"
+  },
+  "Speaker Black B [5b2cb54f]": {
+   "image": "Sound_B_d.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.30000001192092896,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "Sound_n.png"
+  },
+  "Speaker Grey A [59a6cc3c]": {
+   "image": "Sound_A_d.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.30000001192092896,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "Sound_n.png"
+  },
+  "Speaker Grey B [3cf2ed8a]": {
+   "image": "Sound_B_d.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.30000001192092896,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "Sound_n.png"
+  },
+  "Stitching Steering Wheel Black [91baeb46]": {
+   "image": "SWStitches_d.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 1.0,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "SWStitches_n.png"
+  },
+  "Stitching White [053e7a9e]": {
+   "image": "Stitches_d_1_white.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 1.0,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "Stitches_n_1.png"
+  },
+  "Suede Dust White [rmf5kxr3]": {
+   "image": null,
+   "color": [
+    0.6117647290229797,
+    0.6117647290229797,
+    0.6117647290229797,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.699999988079071,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "Suede_1_N.png"
+  },
+  "Tires [5eb91d561f1d8000160fbc56:be9eb77d]": {
+   "image": "Tire_245_45_R20_C.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "Tire_245_45_R20_N.png"
+  },
+  "Windows Ext Clear [e3220bc7]": {
+   "image": null,
+   "color": [
+    0.24313725531101227,
+    0.3764705955982208,
+    0.3764705955982208,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.03999999910593033,
+   "alpha": 0.07999999821186066,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Windows Ext Tinted [b8d3cd2c]": {
+   "image": null,
+   "color": [
+    0.0235294122248888,
+    0.03921568766236305,
+    0.03921568766236305,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.03999999910593033,
+   "alpha": 0.18000000715255737,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Windows Int [stvrpgnt]": {
+   "image": null,
+   "color": [
+    0.3176470696926117,
+    0.40392157435417175,
+    0.40392157435417175,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.03999999910593033,
+   "alpha": 0.18000000715255737,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  }
+ },
+ "cars": [
+  {
+   "file": "IDBuzz_IntMaterialAtlas.fbx",
+   "tris": 388186,
+   "ratio": 0.232
+  },
+  {
+   "file": "IDBuzz_ExtBodyMaterialA.fbx",
+   "tris": 195633,
+   "ratio": 0.46
+  },
+  {
+   "file": "IDBuzz_RimFLAbdeckkappe.fbx",
+   "tris": 25408,
+   "ratio": 1.0
+  }
+ ],
+ "log": []
+}

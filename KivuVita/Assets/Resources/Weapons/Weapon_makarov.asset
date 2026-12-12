@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab3e8a276bcb6814daa4ba2b18b1d256, type: 3}
+  m_Name: Weapon_makarov
+  m_EditorClassIdentifier: 
+  id: makarov
+  nameKey: weapon.makarov
+  tier: 4
+  kind: 4
+  automatic: 0
+  damage: 24
+  roundsPerMinute: 380
+  magazineSize: 8
+  reloadTime: 1.6
+  ammoItemId: ammo_9x18
+  range: 60
+  hipSpread: 3
+  aimSpread: 1.2
+  recoil: 1
+  pellets: 1
+  explosionRadius: 0
+  aimFieldOfView: 50
+  model: {fileID: 919132149155446097, guid: eeb4cf8133916864ba3f608659306535, type: 3}
+  fireSounds:
+  - {fileID: 8300000, guid: 423fc848ae51a0f4fa8d3505025ed8da, type: 3}
+  - {fileID: 8300000, guid: 77584b80506c17e4e8b3c589a9968d6b, type: 3}
+  - {fileID: 8300000, guid: d4093560c6843124a85f6267f60f98ee, type: 3}
+  reloadSound: {fileID: 8300000, guid: 6dc01601185f45e409e9171962f5fd52, type: 3}
+  emptySound: {fileID: 8300000, guid: 7ec736767f9da84468a8be05704dac8a, type: 3}
+  tailSound: {fileID: 8300000, guid: 0ac4e279b4625544baad2a9ceb15d7cb, type: 3}
+  hitSounds: []

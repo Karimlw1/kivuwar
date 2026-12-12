@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab3e8a276bcb6814daa4ba2b18b1d256, type: 3}
+  m_Name: Weapon_tt33
+  m_EditorClassIdentifier: 
+  id: tt33
+  nameKey: weapon.tt33
+  tier: 4
+  kind: 4
+  automatic: 0
+  damage: 28
+  roundsPerMinute: 360
+  magazineSize: 8
+  reloadTime: 1.7
+  ammoItemId: ammo_762x25
+  range: 70
+  hipSpread: 3
+  aimSpread: 1.1
+  recoil: 1.2
+  pellets: 1
+  explosionRadius: 0
+  aimFieldOfView: 50
+  model: {fileID: 919132149155446097, guid: dc89e3badf864284884d5442f0442059, type: 3}
+  fireSounds:
+  - {fileID: 8300000, guid: fb97209ac2773bd48a641a2608e799e7, type: 3}
+  - {fileID: 8300000, guid: 0f524ae53ee6aa14da05baa5497ecc15, type: 3}
+  - {fileID: 8300000, guid: ade550e66c14ef044a697371a207faec, type: 3}
+  reloadSound: {fileID: 8300000, guid: 6dc01601185f45e409e9171962f5fd52, type: 3}
+  emptySound: {fileID: 8300000, guid: 7ec736767f9da84468a8be05704dac8a, type: 3}
+  tailSound: {fileID: 8300000, guid: 0ac4e279b4625544baad2a9ceb15d7cb, type: 3}
+  hitSounds: []

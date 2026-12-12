@@ -1,0 +1,135 @@
+{
+ "materials": {
+  "Material.001": {
+   "image": "car_mercedes_benzslk55amg_occ_Out_png.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Material.002": {
+   "image": "car_mercedes_benzslk55amg_df_Out_png.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Material.003": {
+   "image": "car_bottom_df_Out_png.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Material.004": {
+   "image": "2000px-German_license_plate.svg.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Material.005": {
+   "image": "car_tyres_df_Out_png.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Material.006": {
+   "image": "car_mercedes_benzslk55amg_glows_Out_png.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  }
+ },
+ "cars": [
+  {
+   "file": "SLK55_chassiscarpaint.fbx",
+   "tris": 21754,
+   "ratio": 1.0
+  },
+  {
+   "file": "SLK55_detachbumperB25p.fbx",
+   "tris": 2172,
+   "ratio": 1.0
+  },
+  {
+   "file": "SLK55_glassesglasswind.fbx",
+   "tris": 414,
+   "ratio": 1.0
+  },
+  {
+   "file": "SLK55_lightspositionfr.fbx",
+   "tris": 160,
+   "ratio": 1.0
+  },
+  {
+   "file": "SLK55_lightsreverseglo.fbx",
+   "tris": 72,
+   "ratio": 1.0
+  },
+  {
+   "file": "SLK55_lightspositionba.fbx",
+   "tris": 54,
+   "ratio": 1.0
+  },
+  {
+   "file": "SLK55_lightsbrakesglow.fbx",
+   "tris": 48,
+   "ratio": 1.0
+  }
+ ],
+ "log": [
+  "plate replaced: car_license_plates_new.png",
+  "plate replaced: car_license_plates_new.png.001"
+ ]
+}

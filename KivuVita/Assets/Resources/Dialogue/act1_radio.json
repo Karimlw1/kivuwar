@@ -1,0 +1,37 @@
+{
+  "id": "act1_radio",
+  "lines": [
+    {
+      "speaker": "radio",
+      "en": "...this is Sake community radio... gunfire has been reported at the northern entrance of the town...",
+      "fr": "...ici la radio communautaire de Sake... des tirs sont signalés à l'entrée nord de la ville...",
+      "run": "event:gunshots"
+    },
+    {
+      "speaker": "radio",
+      "en": "Armed men are moving towards the centre. Stay inside. I repeat, stay inside.",
+      "fr": "Des hommes armés se dirigent vers le centre. Restez chez vous. Je répète, restez chez vous."
+    },
+    {
+      "speaker": "lwano",
+      "en": "What was that...?",
+      "fr": "C'était quoi, ça... ?",
+      "run": "event:gunshots"
+    },
+    {
+      "speaker": "radio",
+      "en": "...the Katanyama... they are taking the young men... from house to house...",
+      "fr": "...les Katanyama... ils emmènent les jeunes hommes... maison par maison..."
+    },
+    {
+      "speaker": "lwano",
+      "en": "The Katanyama are in the town. Papa... Maman... Omari!",
+      "fr": "Les Katanyama sont dans la ville. Papa... Maman... Omari !"
+    },
+    {
+      "speaker": "lwano",
+      "en": "I have to get to them. And they must not see me.",
+      "fr": "Je dois aller chez eux. Et ils ne doivent pas me voir."
+    }
+  ]
+}

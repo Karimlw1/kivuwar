@@ -1,0 +1,27 @@
+{
+ "materials": {
+  "Sarolea_300k_ZR_Material_u1_v1": {
+   "image": "Sarolea_300k_ZR_Material_u1_v1_baseColor.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.6007897257804871,
+   "rough": 1.0,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  }
+ },
+ "cars": [
+  {
+   "file": "Moto_Sarolea.fbx",
+   "tris": 286301,
+   "ratio": 0.314
+  }
+ ],
+ "log": []
+}

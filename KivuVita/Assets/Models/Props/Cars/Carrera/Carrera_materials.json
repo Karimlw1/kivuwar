@@ -1,0 +1,263 @@
+{
+ "materials": {
+  "coat": {
+   "image": null,
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "full_black": {
+   "image": null,
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "glass": {
+   "image": null,
+   "color": [
+    0.9258264303207397,
+    0.9258264303207397,
+    0.9258264303207397,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "license": {
+   "image": null,
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "lights": {
+   "image": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "logo": {
+   "image": null,
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Material": {
+   "image": null,
+   "color": [
+    0.01466960646212101,
+    0.01466960646212101,
+    0.01466960646212101,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Material.001": {
+   "image": null,
+   "color": [
+    1.0,
+    0.0,
+    0.012904167175292969,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "paint": {
+   "image": null,
+   "color": [
+    0.032129544764757156,
+    0.032129544764757156,
+    0.032129544764757156,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "plastic": {
+   "image": null,
+   "color": [
+    0.010021845810115337,
+    0.010021845810115337,
+    0.010021845810115337,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "rubber": {
+   "image": null,
+   "color": [
+    0.004241900518536568,
+    0.004241900518536568,
+    0.004241900518536568,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "silver": {
+   "image": null,
+   "color": [
+    0.08714018762111664,
+    0.08714018762111664,
+    0.08714018762111664,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "tex_shiny": {
+   "image": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "window": {
+   "image": null,
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  }
+ },
+ "cars": [
+  {
+   "file": "Carrera_boot011.fbx",
+   "tris": 177616,
+   "ratio": 0.507
+  },
+  {
+   "file": "Carrera_Cylinder001.fbx",
+   "tris": 52704,
+   "ratio": 1.0
+  },
+  {
+   "file": "Carrera_Cylinder000.fbx",
+   "tris": 26096,
+   "ratio": 1.0
+  },
+  {
+   "file": "Carrera_Cylinder002.fbx",
+   "tris": 22768,
+   "ratio": 1.0
+  },
+  {
+   "file": "Carrera_boot008.fbx",
+   "tris": 6138,
+   "ratio": 1.0
+  },
+  {
+   "file": "Carrera_boot010.fbx",
+   "tris": 3170,
+   "ratio": 1.0
+  },
+  {
+   "file": "Carrera_bumperfront004.fbx",
+   "tris": 2943,
+   "ratio": 1.0
+  },
+  {
+   "file": "Carrera_bumperfront001.fbx",
+   "tris": 2880,
+   "ratio": 1.0
+  }
+ ],
+ "log": [
+  "plate replaced: 2000px-German_license_plate.svg.png",
+  "badge blanked: 2013-Porsche-911-Carrera-4S-Cabriolet-white-wheel.jpg",
+  "could not save 2013-Porsche-911-Carrera-4S-Cabriolet-white-wheel.jpg: Error: Image '2013-Porsche-911-Carrera-4S-Cabriolet-white-wheel.jpg' does not have any image data\n",
+  "badge blanked: porsche_logo_PNG1.png",
+  "removed flat/shadow: Plane"
+ ]
+}

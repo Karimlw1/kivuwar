@@ -1,0 +1,11 @@
+{
+  "id": "act1_exit",
+  "lines": [
+    {
+      "speaker": "lwano",
+      "en": "Maman... Papa... I'm coming.",
+      "fr": "Maman... Papa... j'arrive.",
+      "run": "event:road_goma"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "act1_yard",
+  "lines": [
+    {
+      "speaker": "maman",
+      "en": "Lwano! Finally. Where were you hiding?",
+      "fr": "Lwano ! Enfin. Tu te cachais où ?"
+    },
+    {
+      "speaker": "lwano",
+      "en": "At the market, Maman. Looking for work.",
+      "fr": "Au marché, Maman. Je cherchais du travail."
+    },
+    {
+      "speaker": "maman",
+      "en": "Eh! That's my son. God will open a door, you'll see.",
+      "fr": "Eh ! C'est mon fils, ça. Dieu va ouvrir une porte, tu verras."
+    },
+    {
+      "speaker": "maman",
+      "en": "Go and greet your father. He has been glued to that radio all day.",
+      "fr": "Va saluer ton père. Il est collé à cette radio depuis ce matin."
+    },
+    {
+      "speaker": "papa",
+      "en": "My son. Come, sit a moment.",
+      "fr": "Mon fils. Viens, assieds-toi un moment."
+    },
+    {
+      "speaker": "papa",
+      "en": "You heard? The Katanyama took Kibumba this morning. People are running from Rugari.",
+      "fr": "Tu as entendu ? Les Katanyama ont pris Kibumba ce matin. Les gens fuient Rugari."
+    },
+    {
+      "speaker": "lwano",
+      "en": "They won't come to Sake, Papa... will they?",
+      "fr": "Ils ne viendront pas à Sake, Papa... hein ?"
+    },
+    {
+      "speaker": "papa",
+      "en": "Let God hear you. But a man prepares, even when he hopes.",
+      "fr": "Que Dieu t'entende. Mais un homme se prépare, même quand il espère."
+    },
+    {
+      "speaker": "papa",
+      "en": "And listen to me well. They don't only kill. They take the young men by force, to make them fight in their army.",
+      "fr": "Et écoute-moi bien. Ils ne font pas que tuer. Ils prennent les jeunes hommes de force, pour les faire combattre dans leur armée."
+    },
+    {
+      "speaker": "papa",
+      "en": "Old men like me, the women... they leave us. But you and your brother, they will want you.",
+      "fr": "Les vieux comme moi, les femmes... ils nous laissent. Mais toi et ton frère, ils vous voudront."
+    },
+    {
+      "speaker": "lwano",
+      "en": "And if we refuse?",
+      "fr": "Et si on refuse ?"
+    },
+    {
+      "speaker": "papa",
+      "en": "Then they shoot. So if they come, you don't argue, you don't wait. You run, you hide, and you never let them catch you.",
+      "fr": "Alors ils tirent. Donc s'ils viennent, tu ne discutes pas, tu n'attends pas. Tu cours, tu te caches, et tu ne te laisses jamais attraper."
+    },
+    {
+      "speaker": "papa",
+      "en": "If anything happens tonight... anything... you come straight here. You hear me?",
+      "fr": "S'il se passe quelque chose cette nuit... n'importe quoi... tu viens directement ici. Tu m'entends ?"
+    },
+    {
+      "speaker": "lwano",
+      "en": "I hear you, Papa.",
+      "fr": "Je t'entends, Papa."
+    },
+    {
+      "speaker": "maman",
+      "en": "Now go and call your brother. He's at Jeanbeck's again, those two...",
+      "fr": "Maintenant va appeler ton frère. Il est encore chez Jeanbeck, ces deux-là..."
+    },
+    {
+      "run": "complete:find_family;objective:join_omari@Omari;flag:papa_warned"
+    }
+  ]
+}

@@ -1,0 +1,909 @@
+{
+ "materials": {
+  "Airbag Tag [a7efe327]": {
+   "image": "TBT61S_0000_d.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 1.0,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Airbags [e1855a52] (source UV missing)": {
+   "image": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 1.0,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Ambilight Tiguan [db31ca7e]": {
+   "image": "Ambilight.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 2.0,
+   "normal": null
+  },
+  "Ambilight Tiguan Legroom [r4gu4pz2]": {
+   "image": "CircularGradient_low.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.10000000149011612,
+   "normal": null
+  },
+  "Ambilight Tiguan MY25 DashDisplay [zvu6b1fq]": {
+   "image": "TiguanMY25_Display_Ambilight.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 2.0,
+   "normal": null
+  },
+  "Ambilight Tiguan MY25 Speedometer [666eq7kd]": {
+   "image": "TiguanMY25_Speedometer_ambilight.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 2.0,
+   "normal": null
+  },
+  "Black Glossy [5eb91cf31f1d8000160fbc54]": {
+   "image": null,
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.0,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Brake Rotor [e487b460]": {
+   "image": null,
+   "color": [
+    0.8117647171020508,
+    0.8117647171020508,
+    0.8117647171020508,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Brushed Metal [5eb911771f1d8000160fbc46]": {
+   "image": null,
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.8600000143051147,
+   "rough": 0.30000001192092896,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Dark Red Glossy [n8k0e5e5:88f5k7uc]": {
+   "image": null,
+   "color": [
+    0.4000000059604645,
+    0.007843137718737125,
+    0.01568627543747425,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.10000000149011612,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Fabric TPD2ZA [lbdkptr4]": {
+   "image": "TPD2ZA_d.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.8799999952316284,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "TPD2ZA_n.png"
+  },
+  "Glass Clear HDR [1684b13c]": {
+   "image": null,
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.03999999910593033,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Glass Clear HDR [1684b13c].001": {
+   "image": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.03999999910593033,
+   "alpha": 0.07999999821186066,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Glow Main Warm [27cu4ji0]": {
+   "image": null,
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 30.0,
+   "normal": null
+  },
+  "Gris Ascot [laou1klg]": {
+   "image": null,
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 1.0,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Int Black Synthetic Fabric [lztxptc6]": {
+   "image": "BlackSyntheticFabric_C.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.15000000596046448,
+   "rough": 0.8799999952316284,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "BlackSyntheticFabric_N.png"
+  },
+  "Int Carpet Bottom [d483233d]": {
+   "image": "TFD07N_d.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 1.0,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Int Carpet Storage [7d593573]": {
+   "image": "TFBCA9_d.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 1.0,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Int Seatbelt [302aaa32]": {
+   "image": "TGB041_d.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "TGB041_n.png"
+  },
+  "Int SW Stitching Black [59853944]": {
+   "image": "SWStitches_d.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 1.0,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "SWStitches_n.png"
+  },
+  "Leather Smooth Black [430d14a8]": {
+   "image": null,
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.4000000059604645,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "BPE6C3_n.png"
+  },
+  "Leather Smooth Black [430d14a8].001": {
+   "image": null,
+   "color": [
+    0.03529411926865578,
+    0.03529411926865578,
+    0.03529411926865578,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.4000000059604645,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "BPE6C3_n.png"
+  },
+  "Leather Smooth BPE6C3 [aaf0d5fa]": {
+   "image": null,
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.44999998807907104,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "BPE6C3_n.png"
+  },
+  "Leather Smooth BPE6C3 [aaf0d5fa].001": {
+   "image": null,
+   "color": [
+    0.03529411926865578,
+    0.03529411926865578,
+    0.03529411926865578,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.44999998807907104,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "BPE6C3_n.png"
+  },
+  "Leather Smooth Brown Light [rcdnt8pc]": {
+   "image": null,
+   "color": [
+    0.16078431904315948,
+    0.0784313753247261,
+    0.04313725605607033,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.4000000059604645,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "BPE6C3_n.png"
+  },
+  "Leather Smooth Grey [900b2a19]": {
+   "image": null,
+   "color": [
+    0.4000000059604645,
+    0.4000000059604645,
+    0.4000000059604645,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.4000000059604645,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "BPE6C3_n.png"
+  },
+  "Leather Smooth Perforated Black [44533c9f]": {
+   "image": "YVA69T_d.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "YVA69T_n2.png"
+  },
+  "Leather Smooth Perforated Brown Light [ycduzqlo]": {
+   "image": "YVA7H2_spec.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.4000000059604645,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "YVA7H2_n.png"
+  },
+  "Material Atlas [6e44401f:88f5k7uc]": {
+   "image": "MaterialAtlas_C.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Material Atlas [6e44401f]": {
+   "image": "MaterialAtlas_C.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Material Atlas [6e44401f] (source UV missing)": {
+   "image": null,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 1.0,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Material Atlas [6e44401f].001": {
+   "image": "MaterialAtlas_C.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Mirror [ddg3xe4x]": {
+   "image": null,
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 1.5,
+   "rough": 0.05000000074505806,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Nubs Diamonds [qafsjfuj]": {
+   "image": null,
+   "color": [
+    0.027450980618596077,
+    0.027450980618596077,
+    0.027450980618596077,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "Diamond_K0M4PK_n_.png"
+  },
+  "Pillars Dark [b7e70903]": {
+   "image": null,
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.6200000047683716,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "K3DRM5_n.png"
+  },
+  "Plastic Stripes Rough Black [617fca70:88f5k7uc]": {
+   "image": null,
+   "color": [
+    0.027450980618596077,
+    0.027450980618596077,
+    0.027450980618596077,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.30000001192092896,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "LineReflector_N.png"
+  },
+  "Reflector Red [043760da:88f5k7uc]": {
+   "image": null,
+   "color": [
+    0.5098039507865906,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.44999998807907104,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "Reflector_N.png"
+  },
+  "Reflector Red [043760da]": {
+   "image": null,
+   "color": [
+    0.5098039507865906,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.44999998807907104,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "Reflector_N.png"
+  },
+  "Reflector Red Dark [gx8xlbus]": {
+   "image": null,
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.44999998807907104,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "Reflector_N.png"
+  },
+  "Reflector White [107dfbaa:88f5k7uc]": {
+   "image": null,
+   "color": [
+    0.7803921699523926,
+    0.7803921699523926,
+    0.7803921699523926,
+    1.0
+   ],
+   "metal": 1.0,
+   "rough": 0.44999998807907104,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "Reflector_N.png"
+  },
+  "Roofliner Dark [5ca7a3f6]": {
+   "image": null,
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.8999999761581421,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "TPDRN3_n.png"
+  },
+  "Speaker Black A [7f53ec8e]": {
+   "image": "Sound_B_d.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.30000001192092896,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "Sound_n.png"
+  },
+  "Speaker Black B [5b2cb54f]": {
+   "image": "Sound_B_d.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.30000001192092896,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "Sound_n.png"
+  },
+  "Steering Wheel L4X81U [kd74emtd]": {
+   "image": null,
+   "color": [
+    0.03529411926865578,
+    0.03529411926865578,
+    0.03529411926865578,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.6000000238418579,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "L4X81U_n.png"
+  },
+  "Stitching Beige [j6ayrpzk]": {
+   "image": "Stitches_d_1_white.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 1.0,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "Stitches_n_1.png"
+  },
+  "Stitching Black [b2124bc2]": {
+   "image": "Stitches_d_1_black.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "Stitches_n_1.png"
+  },
+  "Stitching Black [b2124bc2].001": {
+   "image": "Stitches_d_1_black.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "Stitches_n_1.png"
+  },
+  "Stitching White [053e7a9e]": {
+   "image": "Stitches_d_1_white.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 1.0,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "Stitches_n_1.png"
+  },
+  "Sun Visor Black [2978afea]": {
+   "image": null,
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.75,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "FKLSX4_n.png"
+  },
+  "Tiguan MY25 Cockpit Ambilight [vsnivdc8]": {
+   "image": "TiguanMY25_cockpit_Ambilight_001.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "Tiguan MY25 Display [4m0jyze4]": {
+   "image": "TiguanMY25_Display.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.10000000149011612,
+   "rough": 1.0,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "Tiguan MY25 Int Doors Ambilight [6s3db37k]": {
+   "image": "TiguanMY25_int_door_Ambilight.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "Tiguan MY25 Speedometer [zlihtlkb]": {
+   "image": "TiguanMY25_Speedometer.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.10000000149011612,
+   "rough": 1.0,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "Tires [5eb91d561f1d8000160fbc56:be9eb77d]": {
+   "image": "Tire_245_45_R20_C.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": "Tire_245_45_R20_N.png"
+  },
+  "Wheelhouse Shadow [f6977457]": {
+   "image": "AOWheelhouse.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.5,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 1.0,
+   "normal": null
+  },
+  "Windows Ext Clear [e3220bc7]": {
+   "image": null,
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.03999999910593033,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Windows Ext Tinted [b8d3cd2c]": {
+   "image": null,
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.03999999910593033,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Windows Int [stvrpgnt]": {
+   "image": null,
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.03999999910593033,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  },
+  "Wood Trim (HLKA53) Tiguan MY25 [km4id7pe]": {
+   "image": "HLKA53_d.png",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metal": 0.0,
+   "rough": 0.30000001192092896,
+   "alpha": 1.0,
+   "transmission": 0.0,
+   "emit": 0.0,
+   "normal": null
+  }
+ },
+ "cars": [
+  {
+   "file": "Tiguan_IntMaterialAtlas.fbx",
+   "tris": 230577,
+   "ratio": 0.39
+  },
+  {
+   "file": "Tiguan_ExtMaterialAtlas.fbx",
+   "tris": 128229,
+   "ratio": 0.702
+  },
+  {
+   "file": "Tiguan_ALUMINUM19FLMate.fbx",
+   "tris": 31792,
+   "ratio": 1.0
+  }
+ ],
+ "log": [
+  "removed flat/shadow: Ext_Body_Grille_Shadow#Grille_Shadow"
+ ]
+}
